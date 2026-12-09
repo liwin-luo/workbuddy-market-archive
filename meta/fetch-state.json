@@ -1,8 +1,8 @@
 {
- "started_at": "2026-12-09T07:10:24+00:00",
+ "started_at": "2026-12-09T07:11:45+00:00",
  "sources": {
   "skills": {
-   "count_skill_md": 374,
+   "count_skill_md": 372,
    "bytes": 31666300
   },
   "connectors": {
@@ -16,5 +16,5 @@
    "failed": []
   }
  },
- "finished_at": "2026-12-09T07:11:07+00:00"
+ "finished_at": "2026-12-09T07:18:31+00:00"
 }
