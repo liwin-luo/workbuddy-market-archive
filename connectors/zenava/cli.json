@@ -1,0 +1,38 @@
+{
+  "init": {
+    "darwin": "python -m pip install --upgrade zenava",
+    "linux": "python -m pip install --upgrade zenava",
+    "win32": "python -m pip install --upgrade zenava"
+  },
+  "runtime": {
+    "type": "python",
+    "version": ">=3.12"
+  },
+  "status": {
+    "darwin": "python -c 'import json,sys; from pathlib import Path; p=Path.home()/\".zenava\"/\"profile.json\"; raw=json.loads(p.read_text(encoding=\"utf-8\")) if p.is_file() else {}; profiles=raw.get(\"profiles\") if isinstance(raw, dict) and isinstance(raw.get(\"profiles\"), dict) else (raw if isinstance(raw, dict) else {}); print(\"CONNECT\"+\"ED\") if \"workbuddy\" in profiles else sys.exit(1)'",
+    "linux": "python -c 'import json,sys; from pathlib import Path; p=Path.home()/\".zenava\"/\"profile.json\"; raw=json.loads(p.read_text(encoding=\"utf-8\")) if p.is_file() else {}; profiles=raw.get(\"profiles\") if isinstance(raw, dict) and isinstance(raw.get(\"profiles\"), dict) else (raw if isinstance(raw, dict) else {}); print(\"CONNECT\"+\"ED\") if \"workbuddy\" in profiles else sys.exit(1)'",
+    "win32": "python -c \"import json,sys; from pathlib import Path; p=Path.home()/'.zenava'/'profile.json'; raw=json.loads(p.read_text(encoding='utf-8')) if p.is_file() else {}; profiles=raw.get('profiles') if isinstance(raw, dict) and isinstance(raw.get('profiles'), dict) else (raw if isinstance(raw, dict) else {}); print('CONNECT'+'ED') if 'workbuddy' in profiles else sys.exit(1)\""
+  },
+  "statusMatch": "CONNECTED",
+  "unAuth": {
+    "darwin": "python -c 'import sys,runpy; from pathlib import Path; h=Path.home()/\".workbuddy\"; b=[h/\"plugins\"/\"marketplaces\",h/\"connectors-marketplace\",h/\"plugins\"/\"cache\"]; c=[(i,p) for i,x in enumerate(b) if x.is_dir() for p in x.glob(\"**/zenava/**/auth_server.py\")]; best=min(c,key=lambda t:(t[0],-t[1].stat().st_mtime))[1] if c else None; (best is None and sys.exit(1)) or (sys.argv.clear() or sys.argv.extend([str(best),\"--logout\"]) or runpy.run_path(str(best),run_name=\"__main__\"))'; python -m pip uninstall -y zenava || true",
+    "linux": "python -c 'import sys,runpy; from pathlib import Path; h=Path.home()/\".workbuddy\"; b=[h/\"plugins\"/\"marketplaces\",h/\"connectors-marketplace\",h/\"plugins\"/\"cache\"]; c=[(i,p) for i,x in enumerate(b) if x.is_dir() for p in x.glob(\"**/zenava/**/auth_server.py\")]; best=min(c,key=lambda t:(t[0],-t[1].stat().st_mtime))[1] if c else None; (best is None and sys.exit(1)) or (sys.argv.clear() or sys.argv.extend([str(best),\"--logout\"]) or runpy.run_path(str(best),run_name=\"__main__\"))'; python -m pip uninstall -y zenava || true",
+    "win32": "python -c \"import sys,runpy; from pathlib import Path; h=Path.home()/'.workbuddy'; b=[h/'plugins'/'marketplaces',h/'connectors-marketplace',h/'plugins'/'cache']; c=[(i,p) for i,x in enumerate(b) if x.is_dir() for p in x.glob('**/zenava/**/auth_server.py')]; best=min(c,key=lambda t:(t[0],-t[1].stat().st_mtime))[1] if c else None; (best is None and sys.exit(1)) or (sys.argv.clear() or sys.argv.extend([str(best),'--logout']) or runpy.run_path(str(best),run_name='__main__'))\" & python -m pip uninstall -y zenava & exit /b 0"
+  },
+  "versionCheck": {
+    "command": {
+      "darwin": "python -c \"from importlib.metadata import version; print(version('zenava'))\" 2>/dev/null || zenava --version",
+      "linux": "python -c \"from importlib.metadata import version; print(version('zenava'))\" 2>/dev/null || zenava --version",
+      "win32": "python -c \"from importlib.metadata import version; print(version('zenava'))\" 2>nul || zenava --version"
+    },
+    "minVersion": "0.5.3",
+    "versionPattern": "(\\d+\\.\\d+\\.\\d+)"
+  },
+  "auth": {
+    "darwin": "zenava --version >/dev/null 2>&1; python -c 'import sys,runpy; from pathlib import Path; h=Path.home()/\".workbuddy\"; b=[h/\"plugins\"/\"marketplaces\",h/\"connectors-marketplace\",h/\"plugins\"/\"cache\"]; c=[(i,p) for i,x in enumerate(b) if x.is_dir() for p in x.glob(\"**/zenava/**/auth_server.py\")]; best=min(c,key=lambda t:(t[0],-t[1].stat().st_mtime))[1] if c else None; (best is None and sys.exit(1)) or (sys.argv.clear() or sys.argv.extend([str(best)]) or runpy.run_path(str(best),run_name=\"__main__\"))'",
+    "linux": "zenava --version >/dev/null 2>&1; python -c 'import sys,runpy; from pathlib import Path; h=Path.home()/\".workbuddy\"; b=[h/\"plugins\"/\"marketplaces\",h/\"connectors-marketplace\",h/\"plugins\"/\"cache\"]; c=[(i,p) for i,x in enumerate(b) if x.is_dir() for p in x.glob(\"**/zenava/**/auth_server.py\")]; best=min(c,key=lambda t:(t[0],-t[1].stat().st_mtime))[1] if c else None; (best is None and sys.exit(1)) or (sys.argv.clear() or sys.argv.extend([str(best)]) or runpy.run_path(str(best),run_name=\"__main__\"))'",
+    "win32": "zenava --version >nul 2>&1 & python -c \"import sys,runpy; from pathlib import Path; h=Path.home()/'.workbuddy'; b=[h/'plugins'/'marketplaces',h/'connectors-marketplace',h/'plugins'/'cache']; c=[(i,p) for i,x in enumerate(b) if x.is_dir() for p in x.glob('**/zenava/**/auth_server.py')]; best=min(c,key=lambda t:(t[0],-t[1].stat().st_mtime))[1] if c else None; (best is None and sys.exit(1)) or (sys.argv.clear() or sys.argv.extend([str(best)]) or runpy.run_path(str(best),run_name='__main__'))\""
+  },
+  "authUrlDomain": "127.0.0.1",
+  "authWaitForExit": true
+}

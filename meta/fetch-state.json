@@ -1,0 +1,20 @@
+{
+ "started_at": "2026-12-09T07:02:11+00:00",
+ "sources": {
+  "skills": {
+   "count_skill_md": 374,
+   "bytes": 31666300
+  },
+  "connectors": {
+   "count": 567,
+   "bytes": 42875027
+  },
+  "experts": {
+   "experts": 429,
+   "bundles": 429,
+   "kept_files": 2946,
+   "failed": []
+  }
+ },
+ "finished_at": "2026-12-09T07:02:57+00:00"
+}

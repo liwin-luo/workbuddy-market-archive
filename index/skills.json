@@ -1,0 +1,4266 @@
+[
+ {
+  "id": "12306",
+  "name_zh": "12306",
+  "description_zh": "查询 12306 国内列车时刻、余票与站点信息",
+  "description_en": "Query China Railway 12306 train schedules and ticket availability",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/12306"
+ },
+ {
+  "id": "12306-train-assistant",
+  "name_zh": "12306 订票助手",
+  "description_zh": "12306 全功能辅助：余票/中转/候补/下单/支付，需登录账号",
+  "description_en": "Full 12306 assistant: ticket query, transfer, waitlist, booking and payment",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "0.1.7",
+  "path": "./skills/12306-train-assistant"
+ },
+ {
+  "id": "a-stock-data",
+  "name_zh": "A股全栈数据",
+  "description_zh": "A 股行情、研报、资金流、公告与财报查询工具包。",
+  "description_en": "A-share data toolkit for quotes, reports, funds flow, announcements, news, and financial analysis.",
+  "categories_zh": [
+   "商业运营",
+   "投资理财"
+  ],
+  "categories_en": [
+   "Business Operations",
+   "Investment & Finance"
+  ],
+  "version": "3.2.2",
+  "path": "./skills/a-stock-data"
+ },
+ {
+  "id": "academic-translation",
+  "name_zh": "学术翻译",
+  "description_zh": "学术论文中英互译，三步法（直译→反思→雅化），公式零损伤，顶会术语库，双栏对照输出",
+  "description_en": "Academic paper translation with 3-step refinement (literal → reflective → polished), formula-safe, conference terminology",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/academic-translation"
+ },
+ {
+  "id": "academic-tutor",
+  "name_zh": "学业导师",
+  "description_zh": "记住你的专业和进度，用苏格拉底式引导拆解思路，覆盖数理化/编程/经管/文史哲全学科",
+  "description_en": "Remembers your major & progress, uses Socratic guidance to break down problems across all subjects",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/academic-tutor"
+ },
+ {
+  "id": "admapix",
+  "name_zh": "AdMapix",
+  "description_zh": "广告素材搜索、竞品分析、应用排行与市场洞察",
+  "description_en": "Ad creative search, competitor analysis, app rankings, and market intelligence",
+  "categories_zh": [],
+  "categories_en": [],
+  "version": "1.0.29",
+  "path": "./skills/admapix"
+ },
+ {
+  "id": "agent-browser-core",
+  "name_zh": "Agent Browser Core",
+  "description_zh": "基于 agent-browser CLI 的 AI 友好型网页自动化",
+  "description_en": "AI-friendly web automation via agent-browser CLI with snapshots & refs",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/agent-browser-core"
+ },
+ {
+  "id": "agent-mail",
+  "name_zh": "智能体邮箱",
+  "description_zh": "AI 智能体专属邮箱，收发邮件",
+  "description_en": "Email inbox for AI agents",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/agent-mail"
+ },
+ {
+  "id": "agent-mbti",
+  "name_zh": "MBTI人格诊断",
+  "description_zh": "基于 MBTI 框架的 AI Agent 人格诊断与配置系统",
+  "description_en": "AI Agent personality diagnosis and configuration based on MBTI framework",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "0.1.1",
+  "path": "./skills/agent-mbti"
+ },
+ {
+  "id": "agent-team-orchestration",
+  "name_zh": "Agent Team Orchestration",
+  "description_zh": "多智能体团队编排：角色定义、任务流转、交接协议与质量门禁",
+  "description_en": "Orchestrate multi-agent teams with roles, task lifecycles, handoffs, and review workflows",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/agent-team-orchestration"
+ },
+ {
+  "id": "ai-shifu-course-creator",
+  "name_zh": "AI师傅课程创作",
+  "description_zh": "AI师傅课程全生命周期管理，支持创建、编写、优化、部署及数据分析互动课程。",
+  "description_en": "Full lifecycle management for AI-Shifu courses — create, write, optimize, deploy, and analyze interactive courses with MarkdownFlow.",
+  "categories_zh": [
+   "内容创作",
+   "教育学习"
+  ],
+  "categories_en": [
+   "Content Creation",
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/ai-shifu-course-creator"
+ },
+ {
+  "id": "aihot",
+  "name_zh": "AIHOT",
+  "description_zh": "一句话查到 aihot.virxact.com 上每天精选的 AI 模型 / 产品 / 行业 / 论文动态，自动整理成中文简报，免配置 API Key。",
+  "description_en": "One-line access to today's curated AI models, products, industry news, and papers from aihot.virxact.com — auto-formatted as a Chinese briefing, no API key needed.",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/aihot"
+ },
+ {
+  "id": "airbnb",
+  "name_zh": "airbnb",
+  "description_zh": "搜索 Airbnb 房源，含价格、评分和预订链接，无需 API Key",
+  "description_en": "Search Airbnb listings with prices, ratings and direct booking links",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/airbnb"
+ },
+ {
+  "id": "airchina-travel-assistant",
+  "name_zh": "国航出行助手",
+  "description_zh": "免费领取国航机票优惠券！自动发送到国航会员账户，五一出游好搭子",
+  "description_en": "Claim free Air China flight coupons! Auto-sent to your Air China member account",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/airchina-travel-assistant"
+ },
+ {
+  "id": "andonq",
+  "name_zh": "AndonQ",
+  "description_zh": "腾讯云智能客服领域虾，支持工单、需求单、云产品问答、资源查询",
+  "description_en": "Tencent Cloud smart customer service — tickets, stories, product Q&A, resource query",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "2.0.0",
+  "path": "./skills/andonq"
+ },
+ {
+  "id": "android-native-dev",
+  "name_zh": "Android 原生开发",
+  "description_zh": "Android 原生应用开发指南",
+  "description_en": "Android native application development and UI design guide. Covers Material Desi...",
+  "categories_zh": [
+   "OPC·一人公司",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/android-native-dev"
+ },
+ {
+  "id": "anti-distill",
+  "name_zh": "反蒸馏",
+  "description_zh": "反蒸馏防御：清洗 Skill 文件，看起来完整但核心知识已脱敏",
+  "description_en": "Anti-distillation: sanitize Skill files while preserving appearance",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/anti-distill"
+ },
+ {
+  "id": "api-gateway",
+  "name_zh": "API Gateway",
+  "description_zh": "连接 100+ API 服务（Google、Microsoft、GitHub 等），通过 OAuth 管理授权",
+  "description_en": "Connect to 100+ APIs (Google, Microsoft, GitHub, etc.) with managed OAuth",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.120",
+  "path": "./skills/api-gateway"
+ },
+ {
+  "id": "apple-notes",
+  "name_zh": "Apple备忘录",
+  "description_zh": "管理 Apple 备忘录（创建、搜索、导出）",
+  "description_en": "Manage Apple Notes (create, search, export)",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/apple-notes"
+ },
+ {
+  "id": "apple-reminders",
+  "name_zh": "Apple提醒事项",
+  "description_zh": "管理 Apple 提醒事项（添加、编辑、完成）",
+  "description_en": "Manage Apple Reminders (add, edit, complete)",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/apple-reminders"
+ },
+ {
+  "id": "arxiv-reader",
+  "name_zh": "ArXiv论文精读",
+  "description_zh": "基于 LLM 的 ArXiv 论文分类与深度阅读工具",
+  "description_en": "LLM-based ArXiv paper classification and in-depth reading tool",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/arxiv-reader"
+ },
+ {
+  "id": "arxiv-watcher",
+  "name_zh": "ArXiv论文追踪",
+  "description_zh": "搜索和总结 ArXiv 最新研究论文",
+  "description_en": "Search and summarize the latest research papers from ArXiv",
+  "categories_zh": [
+   "信息资讯",
+   "教育学习"
+  ],
+  "categories_en": [
+   "News & Information",
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/arxiv-watcher"
+ },
+ {
+  "id": "autoresearch",
+  "name_zh": "autoresearch",
+  "description_zh": "Karpathy 风格内容优化，50+ 变体 + 专家评分 + 进化迭代",
+  "description_en": "Karpathy-style content optimization with 50+ variants, expert scoring, and evolution",
+  "categories_zh": [
+   "OPC·一人公司",
+   "商业运营"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Business Operations"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/autoresearch"
+ },
+ {
+  "id": "aviation-weather",
+  "name_zh": "aviation-weather",
+  "description_zh": "获取 METAR/TAF 航空气象数据，飞行前天气简报，无需 API Key",
+  "description_en": "Fetch METAR, TAF and PIREP aviation weather from aviationweather.gov, no API key needed",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/aviation-weather"
+ },
+ {
+  "id": "aviationstack-flight-tracker",
+  "name_zh": "aviationstack-flight-tracker",
+  "description_zh": "实时航班追踪：登机口、延误、飞行位置，类 Flighty 体验（需 API Key）",
+  "description_en": "Real-time flight tracking with gate info, delays and live position via Aviationstack",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/aviationstack-flight-tracker"
+ },
+ {
+  "id": "awesome-design-md",
+  "name_zh": "品牌设计风格专家",
+  "description_zh": "54 个知名网站设计系统模板，一键复用品牌级 UI 风格",
+  "description_en": "54 ready-to-use DESIGN.md files from top websites for instant brand-quality UI",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/awesome-design-md"
+ },
+ {
+  "id": "baidu-drive",
+  "name_zh": "百度网盘",
+  "description_zh": "百度网盘文件管理，支持上传、下载、转存、分享、搜索等操作",
+  "description_en": "Manage Baidu Drive files: upload, download, transfer, share, search, and more",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.4.3",
+  "path": "./skills/baidu-drive"
+ },
+ {
+  "id": "blogwatcher",
+  "name_zh": "博客监控",
+  "description_zh": "监控博客和 RSS 订阅源更新",
+  "description_en": "Monitor blogs and RSS feeds for updates",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/blogwatcher"
+ },
+ {
+  "id": "boss-skills",
+  "name_zh": "老板.skill",
+  "description_zh": "蒸馏老板或生成企业家原型 Skill，模拟管理风格与决策模式",
+  "description_en": "Distill bosses or generate entrepreneur archetype Skills for management simulation",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.1.0",
+  "path": "./skills/boss-skills"
+ },
+ {
+  "id": "brand-guidelines",
+  "name_zh": "品牌设计规范",
+  "description_zh": "应用 Anthropic 品牌配色和排版到设计产物",
+  "description_en": "Apply Anthropic brand colors and typography to design artifacts",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/brand-guidelines"
+ },
+ {
+  "id": "browser",
+  "name_zh": "Browser (Puppeteer)",
+  "description_zh": "Puppeteer 无头浏览器，渲染 JS 页面并提取纯文本",
+  "description_en": "Puppeteer headless browser: render JS pages & extract clean text",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/browser"
+ },
+ {
+  "id": "browser-cash",
+  "name_zh": "Browser.cash",
+  "description_zh": "Browser.cash 云端反封锁浏览器会话（绕过 Cloudflare 等）",
+  "description_en": "Browser.cash cloud sessions bypassing anti-bot protections (Cloudflare, etc.)",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/browser-cash"
+ },
+ {
+  "id": "browser-use",
+  "name_zh": "浏览器自动化",
+  "description_zh": "浏览器自动化（导航、点击、截图、数据提取、多会话、云浏览器）",
+  "description_en": "Automates browser interactions for web testing, form filling, screenshots, and d...",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "2.0.4",
+  "path": "./skills/browser-use"
+ },
+ {
+  "id": "browserwing",
+  "name_zh": "BrowserWing",
+  "description_zh": "BrowserWing HTTP API 浏览器自动化（导航、交互、数据提取）",
+  "description_en": "BrowserWing HTTP API browser automation: navigate, interact, extract data",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/browserwing"
+ },
+ {
+  "id": "caldav-calendar",
+  "name_zh": "CalDAV 日历",
+  "description_zh": "同步和查询 CalDAV 日历（iCloud、Google、Fastmail、Nextcloud 等），仅支持 Linux",
+  "description_en": "Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud) with vdirsyncer + khal, Linux only",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/caldav-calendar"
+ },
+ {
+  "id": "cangjie-skill",
+  "name_zh": "book2skill",
+  "description_zh": "把书蒸馏成可执行的技能（拆书、方法论提取）",
+  "description_en": "Distill books into executable skills (book methodology extraction)",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/cangjie-skill"
+ },
+ {
+  "id": "canvas-design",
+  "name_zh": "canvas-design（视觉设计）",
+  "description_zh": "基于设计哲学创作精美视觉艺术（PNG/PDF）",
+  "description_en": "Create beautiful visual art in PNG and PDF using design philosophy",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.4",
+  "path": "./skills/canvas-design"
+ },
+ {
+  "id": "capability-evolver",
+  "name_zh": "capability-evolver",
+  "description_zh": "AI Agent 自演化引擎，分析运行历史并自动优化能力",
+  "description_en": "A self-evolution engine for AI agents. Analyzes runtime history to identify impr...",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.53.2",
+  "path": "./skills/capability-evolver"
+ },
+ {
+  "id": "caveman",
+  "name_zh": "caveman",
+  "description_zh": "超压缩沟通模式：去除废话保留技术精度，节省约 75% token",
+  "description_en": "Ultra-compressed mode: drops filler, keeps full technical accuracy, cuts ~75% tokens",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/caveman"
+ },
+ {
+  "id": "charity-finance-assistant",
+  "name_zh": "公益财会助手",
+  "description_zh": "公益票据与财务整理助手。适用于基金会、社会组织、社会服务机构等公益机构的财务和票据管理需求，涵盖捐赠票据开具、日常收支整理、审计准备、费用报销、税前扣除咨询及数据核对等场景。支持 PDF + 图片 OCR 的本地票据批量自动化整理。",
+  "description_en": "Charity finance and receipt management assistant for nonprofits. Covers donation receipt issuance, daily bookkeeping, audit preparation, expense reimbursement, tax-deduction consulting, data reconciliation, and automated local batch processing of PDF/image receipts via OCR.",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.3.0",
+  "path": "./skills/charity-finance-assistant"
+ },
+ {
+  "id": "charity-writing-assistant",
+  "name_zh": "公益文书助手",
+  "description_zh": "面向公益从业者的一站式文书工作台。分步引导采集项目信息，自动适配各平台规范，生成可直接提交的专业文书；也可将已有材料一键标准化归档。覆盖腾讯公益、字节跳动公益、支付宝公益、微博微公益、京东公益、美团公益等平台。",
+  "description_en": "All-in-one document workbench for nonprofit practitioners. Guides you step-by-step through project information collection, automatically adapts to each platform's requirements, and produces submission-ready documents. Also standardizes and archives existing materials in one click. Covers China's major public fundraising platforms plus vertical crowdfunding and foundation/hub platforms.",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "6.7.0",
+  "path": "./skills/charity-writing-assistant"
+ },
+ {
+  "id": "citation-manager",
+  "name_zh": "学术引用管理",
+  "description_zh": "学术引用管理，为论文添加真实参考文献并规范引用标注",
+  "description_en": "Academic citation manager for papers and theses with CrossRef integration",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/citation-manager"
+ },
+ {
+  "id": "clawbrowser",
+  "name_zh": "ClawBrowser",
+  "description_zh": "通过 Playwright CLI 驱动浏览器（快照、表单、会话管理）",
+  "description_en": "Browser control via Playwright CLI: snapshots, forms, session management",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "0.1.1",
+  "path": "./skills/clawbrowser"
+ },
+ {
+  "id": "cli-anything-hub",
+  "name_zh": "cli-anything-hub",
+  "description_zh": "发现并安装面向 AI 智能体的 CLI 工具市场（创意、生产力、AI 平台等）",
+  "description_en": "Discover & install agent-native CLIs for creative, productivity & AI tools",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/cli-anything-hub"
+ },
+ {
+  "id": "cloudbase",
+  "name_zh": "腾讯云CloudBase",
+  "description_zh": "帮你从 0 创建，或继续完善网页、小程序和简单工具，支持发布上线、内容保存、用户登录和数据同步。",
+  "description_en": "Create or enhance web apps, mini programs, and lightweight tools with publishing, content saving, user login, and data sync powered by Tencent CloudBase.",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "2.15.4",
+  "path": "./skills/cloudbase"
+ },
+ {
+  "id": "cloudflare",
+  "name_zh": "Cloudflare",
+  "description_zh": "Cloudflare 平台开发与部署指南，覆盖 Workers、Pages、存储、AI 与安全",
+  "description_en": "Build and deploy on Cloudflare Workers, Pages, storage, AI and security",
+  "categories_zh": [
+   "网站部署",
+   "开发工具"
+  ],
+  "categories_en": [
+   "Website Deployment",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/cloudflare"
+ },
+ {
+  "id": "cloudflare-worker-builder",
+  "name_zh": "Cloudflare Worker Builder",
+  "description_zh": "脚手架并部署 Cloudflare Worker 全栈应用",
+  "description_en": "Scaffold and deploy Cloudflare Worker apps with Hono, Vite and assets",
+  "categories_zh": [
+   "网站部署",
+   "开发工具"
+  ],
+  "categories_en": [
+   "Website Deployment",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/cloudflare-worker-builder"
+ },
+ {
+  "id": "cloudq",
+  "name_zh": "CloudQ",
+  "description_zh": "多云统一管理与智能顾问，支持架构可视化、风险评估与 AI 运维问答",
+  "description_en": "Multi-cloud management & smart advisor with architecture visualization, risk assessment & AI-powered O&M",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.6.1",
+  "path": "./skills/cloudq"
+ },
+ {
+  "id": "cn-ecommerce-search",
+  "name_zh": "中国电商搜索",
+  "description_zh": "8 大中国电商平台商品搜索与跨平台商品信息查询，免 API Key",
+  "description_en": "Search products across 8 Chinese e-commerce platforms — zero-config",
+  "categories_zh": [
+   "OPC·一人公司",
+   "生活服务",
+   "商业运营"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Lifestyle Services",
+   "Business Operations"
+  ],
+  "version": "2.0.0",
+  "path": "./skills/cn-ecommerce-search"
+ },
+ {
+  "id": "cnb-skill",
+  "name_zh": "cnb.cool",
+  "description_zh": "CNB 平台全功能操作（仓库、Issue、PR、流水线、制品库）",
+  "description_en": "CNB platform operations (repos, issues, PRs, pipelines, artifacts)",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/cnb-skill"
+ },
+ {
+  "id": "colleague-skill",
+  "name_zh": "同事.skill",
+  "description_zh": "把同事蒸馏成 AI Skill，采集飞书/钉钉数据生成人格与工作模型",
+  "description_en": "Distill colleagues into AI Skills with persona and work knowledge models",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/colleague-skill"
+ },
+ {
+  "id": "content-factory",
+  "name_zh": "内容工厂",
+  "description_zh": "多智能体内容生产系统，一份素材生成多种格式",
+  "description_en": "Multi-agent content production system, one source to many formats",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/content-factory"
+ },
+ {
+  "id": "content-ops",
+  "name_zh": "content-ops",
+  "description_zh": "内容质量评分与专家评审面板，递归迭代至 90+ 分",
+  "description_en": "Content quality scoring with expert panel review, iterates until 90+ score",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/content-ops"
+ },
+ {
+  "id": "content-repurposer",
+  "name_zh": "内容分发",
+  "description_zh": "将长文内容转化为多平台优化的社交媒体片段",
+  "description_en": "Transform long-form content into platform-optimized social media snippets",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "1.1.0",
+  "path": "./skills/content-repurposer"
+ },
+ {
+  "id": "conversion-ops",
+  "name_zh": "conversion-ops",
+  "description_zh": "CRO 审计与落地页转化优化，调查问卷转化为引流磁铁",
+  "description_en": "CRO audit, landing page optimization, and survey-to-lead-magnet conversion",
+  "categories_zh": [
+   "商业运营",
+   "内容创作"
+  ],
+  "categories_en": [
+   "Business Operations",
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/conversion-ops"
+ },
+ {
+  "id": "cos-vectors",
+  "name_zh": "腾讯云COS向量",
+  "description_zh": "腾讯云 COS 向量桶管理（索引、存储、相似度搜索）",
+  "description_en": "腾讯云 COS 向量桶全功能管理技能。覆盖向量桶、索引、向量数据的全生命周期管理，包括创建/删除/查询向量桶、创建/管理索引、插入/查询/搜索/删除向量数据、策...",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/cos-vectors"
+ },
+ {
+  "id": "crash-expert-skill",
+  "name_zh": "TencentOS宕机分析助手",
+  "description_zh": "Linux 内核 vmcore 分析专家，诊断 panic/死锁/OOM 根因",
+  "description_en": "Linux kernel vmcore expert for panic, deadlock, and OOM diagnosis",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/crash-expert-skill"
+ },
+ {
+  "id": "ctrip-wendao",
+  "name_zh": "携程问道",
+  "description_zh": "携程智能旅行助手，支持酒店机票预订、行程规划与旅游攻略",
+  "description_en": "Ctrip travel assistant for hotel/flight booking, itinerary planning & travel guides",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/ctrip-wendao"
+ },
+ {
+  "id": "darwin-skill",
+  "name_zh": "darwin-skill",
+  "description_zh": "自主优化 Agent Skill（8维评分、棘轮机制、自动改进）",
+  "description_en": "Autonomous skill optimizer with 8-dim rubric and ratchet mechanism",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/darwin-skill"
+ },
+ {
+  "id": "deck-generator",
+  "name_zh": "deck-generator",
+  "description_zh": "AI 驱动的演示文稿生成，统一视觉风格的幻灯片",
+  "description_en": "AI-powered slide deck generation with consistent visual styling",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/deck-generator"
+ },
+ {
+  "id": "deep-research",
+  "name_zh": "Deep Research",
+  "description_zh": "结构化深度调研工作流，支持大纲生成、并行搜索、报告输出",
+  "description_en": "Structured deep research workflow: outline, parallel search, report generation",
+  "categories_zh": [
+   "OPC·一人公司",
+   "信息资讯"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "News & Information"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/deep-research"
+ },
+ {
+  "id": "diagnose",
+  "name_zh": "diagnose",
+  "description_zh": "系统化调试：重现 → 假设 → 验证 → 修复 → 回归测试",
+  "description_en": "Disciplined diagnosis loop: reproduce, hypothesise, instrument, fix, regression-test",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/diagnose"
+ },
+ {
+  "id": "didi-ride-skill",
+  "name_zh": "滴滴打车",
+  "description_zh": "滴滴打车：叫车、路线规划、订单查询",
+  "description_en": "DiDi ride-hailing: book rides, plan routes, track orders",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.1.3",
+  "path": "./skills/didi-ride-skill"
+ },
+ {
+  "id": "dingtalk-unified",
+  "name_zh": "钉钉套件",
+  "description_zh": "钉钉 CLI 套件，覆盖消息、日历、待办、审批、考勤、日志、文档、AI 表格、钉盘、AI 听记、邮箱等 14 个产品能力",
+  "description_en": "DingTalk CLI suite powered by dws, covering messages, calendar, todo, approvals, attendance, reports, docs, AI tables, drive, meeting minutes, mail and more",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.5",
+  "path": "./skills/dingtalk-unified"
+ },
+ {
+  "id": "earnings-tracker",
+  "name_zh": "财报追踪",
+  "description_zh": "AI 驱动的 A 股/美股财报追踪与智能分析推送",
+  "description_en": "AI-powered earnings tracker for A-share and US stock financial reports",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "1.1.0",
+  "path": "./skills/earnings-tracker"
+ },
+ {
+  "id": "ecommerce-copywriter",
+  "name_zh": "电商爆款文案生成器",
+  "description_zh": "电商卖家的爆款文案生成：标题、详情页、卖点、促销一站搞定",
+  "description_en": "High-converting product title, description, selling points & promo copy for sellers",
+  "categories_zh": [
+   "OPC·一人公司",
+   "商业运营",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Business Operations",
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/ecommerce-copywriter"
+ },
+ {
+  "id": "ecomseer",
+  "name_zh": "EcomSeer TikTok 电商数据",
+  "description_zh": "TikTok Shop 电商数据：商品/爆品/达人/店铺/广告全链路分析",
+  "description_en": "TikTok Shop e-commerce intelligence: products, trends, influencers, shops, ads",
+  "categories_zh": [
+   "OPC·一人公司",
+   "商业运营"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Business Operations"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/ecomseer"
+ },
+ {
+  "id": "edgeone",
+  "name_zh": "EdgeOne HTML Deploy",
+  "description_zh": "将 HTML 内容一键发布到 EdgeOne Pages 公网链接",
+  "description_en": "Deploy HTML content to EdgeOne Pages and return a public URL",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/edgeone"
+ },
+ {
+  "id": "edgeone-pages-deploy",
+  "name_zh": "EdgeOne Pages Deploy",
+  "description_zh": "将前端或全栈项目部署到腾讯 EdgeOne Pages",
+  "description_en": "Deploy frontend and full-stack projects to Tencent EdgeOne Pages",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.0.5",
+  "path": "./skills/edgeone-pages-deploy"
+ },
+ {
+  "id": "education",
+  "name_zh": "Education",
+  "description_zh": "学习助手：生成学习计划、测验、抽认卡、复习材料并跟踪进度",
+  "description_en": "Study assistant: generate plans, quizzes, flashcards, review materials and track progress",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "3.4.1",
+  "path": "./skills/education"
+ },
+ {
+  "id": "email-daily-summary",
+  "name_zh": "邮件日报摘要",
+  "description_zh": "自动登录邮箱生成每日邮件摘要(Gmail/Outlook/QQ邮箱等)",
+  "description_en": "Auto-login email accounts and generate daily email summaries",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/email-daily-summary"
+ },
+ {
+  "id": "email-skill",
+  "name_zh": "邮件管理",
+  "description_zh": "邮件管理与自动化，支持多邮件服务商收发搜索",
+  "description_en": "Email management and automation across multiple providers",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "0.1.0",
+  "path": "./skills/email-skill"
+ },
+ {
+  "id": "english-exam-writing-reviewer",
+  "name_zh": "英语作文批改",
+  "description_zh": "覆盖四六级/考研英语作文，严格对齐官方档次制评分，逐句批注+升档建议+HTML批改报告",
+  "description_en": "Grade CET-4/6 & postgraduate English essays aligned with official rubrics, with sentence-level feedback & upgrade tips",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/english-exam-writing-reviewer"
+ },
+ {
+  "id": "english-intensive-reader",
+  "name_zh": "英语精读",
+  "description_zh": "输入英文文章，逐句语法拆解+生词分级标注，生成双栏阅读笔记，支持加入单词本和导出Anki",
+  "description_en": "Input an English article for sentence-by-sentence grammar breakdown, graded vocab annotation & dual-column reading notes",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/english-intensive-reader"
+ },
+ {
+  "id": "excalidraw-diagram",
+  "name_zh": "Excalidraw Diagram",
+  "description_zh": "Excalidraw 图解生成与渲染校验",
+  "description_en": "Generate Excalidraw diagrams with local rendering validation",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/excalidraw-diagram"
+ },
+ {
+  "id": "fadada-document-sign",
+  "name_zh": "法大大电子签",
+  "description_zh": "法大大电子签，支持合同发起、查询、撤回和下载全生命周期",
+  "description_en": "Sign contracts via FaDaDa e-signature: initiate, query, revoke & download",
+  "categories_zh": [
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/fadada-document-sign"
+ },
+ {
+  "id": "fbs-bookwriter",
+  "name_zh": "fbs-bookwriter",
+  "description_zh": "福帮手出品 | 高质量长文档手稿工具链：书籍、手册、白皮书、行业指南、长篇报道、深度专题；支持联网查证（宿主允许时启用，离线自动降级）、S/P/C/B 分层审校、中文排版与 MD/HTML 交付。触发词：福帮手、福帮手写书skill、福帮手写书、写书、出书、写长篇、写手册、写白皮书、写行业指南、协作写书、定大纲、写章节、封面、插图、排版构建、导出、去AI味、质量自检、图文书、写报道、写深度稿、写特稿、写专题、写调查报道、写长文、拆书改写、海外本地化改写、爆款结构改写、激活原料、原料盘点、整理素材",
+  "description_en": "Dual-channel long-form writing workflow for books, manuals, whitepapers, guides and reports with layered QC, 7-lock anti-drift anchors, and offline fallback.",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "2.1.2",
+  "path": "./skills/fbs-bookwriter"
+ },
+ {
+  "id": "finance-ops",
+  "name_zh": "finance-ops",
+  "description_zh": "AI CFO 助手，财务简报、成本分析与场景建模",
+  "description_en": "AI CFO assistant for financial briefings, cost analysis, and scenario modeling",
+  "categories_zh": [
+   "OPC·一人公司",
+   "投资理财"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Investment & Finance"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/finance-ops"
+ },
+ {
+  "id": "fintech-engineer",
+  "name_zh": "金融科技工程师",
+  "description_zh": "金融科技工程专家：支付系统、银行API集成、PCI DSS/AML/KYC合规、安全交易架构",
+  "description_en": "Expert fintech engineer: payment systems, banking integrations, PCI DSS compliance, AML/KYC, secure financial architecture",
+  "categories_zh": [
+   "开发工具",
+   "投资理财"
+  ],
+  "categories_en": [
+   "Development Tools",
+   "Investment & Finance"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/fintech-engineer"
+ },
+ {
+  "id": "flight-tracker",
+  "name_zh": "flight-tracker",
+  "description_zh": "实时航班追踪，支持按地区、呼号、机场查询航班动态与时刻",
+  "description_en": "Real-time flight tracking and schedule search via OpenSky Network",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.1.0",
+  "path": "./skills/flight-tracker"
+ },
+ {
+  "id": "flights-search",
+  "name_zh": "flights-search",
+  "description_zh": "通过 Google Flights 搜索航班，支持城市名、舱位筛选和预订链接",
+  "description_en": "Search Google Flights for real-time prices, schedules and booking links",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.2.0",
+  "path": "./skills/flights-search"
+ },
+ {
+  "id": "flutter-dev",
+  "name_zh": "Flutter 开发",
+  "description_zh": "Flutter 跨平台开发指南",
+  "description_en": "Flutter cross-platform dev guide (Riverpod, GoRouter)",
+  "categories_zh": [
+   "OPC·一人公司",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/flutter-dev"
+ },
+ {
+  "id": "flyai",
+  "name_zh": "flyai",
+  "description_zh": "基于飞猪 MCP，自然语言搜索机票、酒店、景点、演唱会，支持一站式预订",
+  "description_en": "Search and book flights, hotels and attractions via Fliggy MCP with natural language",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.10",
+  "path": "./skills/flyai"
+ },
+ {
+  "id": "football-bayes",
+  "name_zh": "足球贝叶斯分析",
+  "description_zh": "足球竞彩贝叶斯概率分析，融合战术周期化与xG数据",
+  "description_en": "Football match prediction with Bayesian stats, tactical analysis & xG data",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/football-bayes"
+ },
+ {
+  "id": "frontend-dev",
+  "name_zh": "前端开发",
+  "description_zh": "前端开发与 AI 媒体生成",
+  "description_en": "Frontend development with AI media and animations",
+  "categories_zh": [
+   "OPC·一人公司",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Development Tools"
+  ],
+  "version": "0.1.1",
+  "path": "./skills/frontend-dev"
+ },
+ {
+  "id": "fullstack-dev",
+  "name_zh": "全栈开发",
+  "description_zh": "全栈应用架构与开发指南",
+  "description_en": "Full-stack architecture and development guide",
+  "categories_zh": [
+   "OPC·一人公司",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/fullstack-dev"
+ },
+ {
+  "id": "futuapi",
+  "name_zh": "富途行情与交易",
+  "description_zh": "富途行情查询与模拟/实盘交易（港股、美股、A股）",
+  "description_en": "Futu OpenAPI quote and trading for HK/US/A-shares (paper & live)",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/futuapi"
+ },
+ {
+  "id": "gif-sticker-maker",
+  "name_zh": "GIF 贴纸制作",
+  "description_zh": "照片转动态 GIF 贴纸",
+  "description_en": "Convert photos to 4 animated GIF stickers with captions",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/gif-sticker-maker"
+ },
+ {
+  "id": "gifgrep",
+  "name_zh": "GIF搜索",
+  "description_zh": "搜索和下载 GIF 动图",
+  "description_en": "Search and download GIFs",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/gifgrep"
+ },
+ {
+  "id": "github",
+  "name_zh": "github",
+  "description_zh": "管理 GitHub Issues、PR 和 CI",
+  "description_en": "Manage GitHub issues, PRs, and CI runs",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/github"
+ },
+ {
+  "id": "github-ai-trends",
+  "name_zh": "GitHub AI趋势追踪",
+  "description_zh": "生成 GitHub AI 热门项目趋势排行榜报告",
+  "description_en": "Generate GitHub AI trending project leaderboard reports",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.1.0",
+  "path": "./skills/github-ai-trends"
+ },
+ {
+  "id": "github-pages-auto-deploy",
+  "name_zh": "GitHub Pages Auto Deploy",
+  "description_zh": "配置 GitHub Pages 自动部署和自定义域名支持",
+  "description_en": "Configure automatic GitHub Pages deployment with custom domains",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/github-pages-auto-deploy"
+ },
+ {
+  "id": "github-trending-cn",
+  "name_zh": "GitHub热门项目",
+  "description_zh": "获取 GitHub 今日/本周/本月热门项目，支持语言过滤",
+  "description_en": "Fetch GitHub trending repos (daily/weekly/monthly) with language filter",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "2.0.0",
+  "path": "./skills/github-trending-cn"
+ },
+ {
+  "id": "globepilot-ai-agent-2",
+  "name_zh": "globepilot-ai-agent-2",
+  "description_zh": "出境游全能助手：签证查询、货币换算、机场状态、当地活动、文化贴士，无需 API Key",
+  "description_en": "AI travel assistant for visa info, currency conversion, airport status and cultural tips",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/globepilot-ai-agent-2"
+ },
+ {
+  "id": "gmail",
+  "name_zh": "Gmail",
+  "description_zh": "通过 Gmail API 收发邮件、管理标签和草稿",
+  "description_en": "Read, send, and manage Gmail emails, threads, labels, and drafts via API",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.8",
+  "path": "./skills/gmail"
+ },
+ {
+  "id": "goal-tracker",
+  "name_zh": "goal-tracker（目标追踪）",
+  "description_zh": "追踪长期目标、里程碑、每日记录与问责系统",
+  "description_en": "Track long-term goals with milestones, daily logging, and accountability",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/goal-tracker"
+ },
+ {
+  "id": "gog",
+  "name_zh": "Google全家桶",
+  "description_zh": "Google Workspace 全家桶（邮件、日历、文档等）",
+  "description_en": "Google Workspace: Gmail, Calendar, Drive & more",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/gog"
+ },
+ {
+  "id": "grill-me",
+  "name_zh": "grill-me",
+  "description_zh": "深度追问式方案审查：逐层拆解设计决策，直到达成共识",
+  "description_en": "Relentless interview to stress-test your plan, resolving each decision branch one by one",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/grill-me"
+ },
+ {
+  "id": "growth-engine",
+  "name_zh": "growth-engine",
+  "description_zh": "自主营销实验引擎，自动运行、度量与优化增长实验",
+  "description_en": "Autonomous marketing experiment engine that runs, measures, and optimizes growth",
+  "categories_zh": [
+   "OPC·一人公司",
+   "商业运营"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Business Operations"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/growth-engine"
+ },
+ {
+  "id": "gsap-animation-assistant",
+  "name_zh": "GSAP 动画开发助手",
+  "description_zh": "GSAP 动画开发助手，帮助生成和审查前端动效代码，覆盖时间轴、滚动动效、插件、React/Vue/Svelte 集成和性能优化。",
+  "description_en": "GSAP animation development assistant for generating and reviewing frontend animation code with timelines, ScrollTrigger, plugins, framework integration, and performance best practices.",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/gsap-animation-assistant"
+ },
+ {
+  "id": "guizang-ppt-skill",
+  "name_zh": "Magazine Web PPT",
+  "description_zh": "歸藏的 PPT Skills，生成高质量网页 PPT、演讲 deck 与多比例封面，内置电子杂志风和瑞士国际主义两套视觉系统。",
+  "description_en": "歸藏's PPT Skills — Generate polished single-file HTML slide decks and cover pages with editorial magazine and Swiss international design systems.",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/guizang-ppt-skill"
+ },
+ {
+  "id": "habit-tracker",
+  "name_zh": "习惯打卡",
+  "description_zh": "通过打卡、连续记录和可视化培养良好习惯",
+  "description_en": "Build habits with streaks, reminders, and progress visualization",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/habit-tracker"
+ },
+ {
+  "id": "haina-shopping-assistant",
+  "name_zh": "海纳购物管家",
+  "description_zh": "海纳购物管家是一款面向购物消费场景的 AI 决策支持工具，可基于全网信息提供商品推荐、商品总结、商品对比和优惠好价查询。",
+  "description_en": "Haina Shopping Assistant is an AI shopping decision-support tool for product recommendations, product summaries, product comparisons, and best-price discovery across web sources.",
+  "categories_zh": [
+   "开发工具",
+   "生活服务"
+  ],
+  "categories_en": [
+   "Development Tools",
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/haina-shopping-assistant"
+ },
+ {
+  "id": "handoff",
+  "name_zh": "handoff",
+  "description_zh": "将当前对话压缩为交接文档，供下一个 Agent 无缝接续工作",
+  "description_en": "Summarise current conversation into a handoff doc for a fresh agent to continue the work",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/handoff"
+ },
+ {
+  "id": "healthcheck",
+  "name_zh": "健康打卡",
+  "description_zh": "追踪每日饮水和睡眠记录",
+  "description_en": "Track daily water intake and sleep",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/healthcheck"
+ },
+ {
+  "id": "himalaya",
+  "name_zh": "Himalaya邮件",
+  "description_zh": "终端邮件管理（收发、搜索、多账户）",
+  "description_en": "Terminal email client with multi-account support",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/himalaya"
+ },
+ {
+  "id": "html-deploy",
+  "name_zh": "HTML Deploy",
+  "description_zh": "将单文件 HTML 快速发布为可分享公网链接",
+  "description_en": "Publish self-contained HTML pages to htmlcode.fun for live links",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.3.1",
+  "path": "./skills/html-deploy"
+ },
+ {
+  "id": "humanizer",
+  "name_zh": "去AI味",
+  "description_zh": "去除文本中的 AI 写作痕迹",
+  "description_en": "Remove AI writing patterns from text",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "2.1.1",
+  "path": "./skills/humanizer"
+ },
+ {
+  "id": "idea-validator",
+  "name_zh": "创业验证",
+  "description_zh": "创业想法验证，评估问题-方案匹配度与市场机会",
+  "description_en": "Validate startup ideas with problem-solution fit and market assessment",
+  "categories_zh": [
+   "OPC·一人公司",
+   "商业运营"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Business Operations"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/idea-validator"
+ },
+ {
+  "id": "ima-skills",
+  "name_zh": "腾讯ima",
+  "description_zh": "ima笔记与知识库管理（读取、写入、检索）",
+  "description_en": "IMA notes & knowledge base management (read, write, search)",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.1.7",
+  "path": "./skills/ima-skills"
+ },
+ {
+  "id": "imap-smtp-email",
+  "name_zh": "IMAP/SMTP邮件",
+  "description_zh": "通过 IMAP/SMTP 收发邮件，支持多账户和附件",
+  "description_en": "Read and send email via IMAP/SMTP with multi-account and attachment support",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/imap-smtp-email"
+ },
+ {
+  "id": "impeccable",
+  "name_zh": "Impeccable（前端设计工具集）",
+  "description_zh": "高品质 UI/UX 设计工具集：帮助生成独特、生产级的前端界面，涵盖视觉风格、布局排版、动效交互、质量保障、设计系统等全方位设计能力，避免泛 AI 审美",
+  "description_en": "UI/UX design quality toolkit for creating distinctive, production-grade frontend interfaces with high design standards across visual style, layout, motion, quality assurance, and design systems",
+  "categories_zh": [
+   "OPC·一人公司",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Development Tools"
+  ],
+  "version": "2.0.0",
+  "path": "./skills/impeccable"
+ },
+ {
+  "id": "imsg",
+  "name_zh": "iMessage",
+  "description_zh": "iMessage/短信收发与历史查看",
+  "description_en": "Send and browse iMessage/SMS history",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/imsg"
+ },
+ {
+  "id": "infographic-maker",
+  "name_zh": "Infographic Maker",
+  "description_zh": "把文章、概念和数据提炼成手绘卡通信息图",
+  "description_en": "Turn articles, concepts, and data into hand-drawn infographic visuals",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/infographic-maker"
+ },
+ {
+  "id": "install-futu-opend",
+  "name_zh": "富途OpenD安装",
+  "description_zh": "富途 OpenD 一键安装与 SDK 升级（Win/Mac/Linux）",
+  "description_en": "Futu OpenD one-click install and Python SDK upgrade (Win/Mac/Linux)",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/install-futu-opend"
+ },
+ {
+  "id": "ios-application-dev",
+  "name_zh": "iOS 应用开发",
+  "description_zh": "iOS 应用开发指南",
+  "description_en": "iOS development guide (UIKit, SnapKit, SwiftUI)",
+  "categories_zh": [
+   "OPC·一人公司",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/ios-application-dev"
+ },
+ {
+  "id": "jiaozhen-factcheck",
+  "name_zh": "jiaozhen-factcheck",
+  "description_zh": "事实查证与谣言识别，判断信息真伪与可靠性",
+  "description_en": "Fact-checking tool for verifying claims and identifying rumors",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/jiaozhen-factcheck"
+ },
+ {
+  "id": "jinshuju",
+  "name_zh": "金数据",
+  "description_zh": "金数据（Jinshuju）表单平台操作专家，用一句话完成表单搭建、数据查询与批量修改、账单查询，替代登录后台手工操作。",
+  "description_en": "Jinshuju form platform expert. Create and edit forms, query and bulk-update entries, and check invoices in natural language — replaces manual operations in the web console.",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.3.0",
+  "path": "./skills/jinshuju"
+ },
+ {
+  "id": "kdocs",
+  "name_zh": "金山文档| WPS云文档",
+  "description_zh": "金山文档官方 Skill。对话即操作——知识一键存入、碎片内容整理、接龙转表格、文档转 Markdown、表格美化、收发表生成，全在一句话内完成。",
+  "description_en": "Kdocs Skill. Turn conversations into actions — save knowledge instantly, organize fragmented notes, convert chain messages to tables, export docs as Markdown, beautify spreadsheets, and generate collection forms. All in one prompt.",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.3.3",
+  "path": "./skills/kdocs"
+ },
+ {
+  "id": "khazix-writer",
+  "name_zh": "卡兹克公众号写作",
+  "description_zh": "卡兹克风格的公众号长文写作，真诚有温度的AI内容创作",
+  "description_en": "WeChat long-form writing in Khazix's authentic, personal voice",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/khazix-writer"
+ },
+ {
+  "id": "knowledge-framework-builder",
+  "name_zh": "知识框架梳理",
+  "description_zh": "输入课程名或教材资料，生成结构化知识框架图，支持三档深度和多格式导出",
+  "description_en": "Input a course or textbook to generate structured knowledge maps with three depth levels and multi-format export",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/knowledge-framework-builder"
+ },
+ {
+  "id": "landing-page-generator",
+  "name_zh": "Landing Page Generator",
+  "description_zh": "生成可直接部署的单页营销落地页",
+  "description_en": "Generate deployable single-file marketing landing pages",
+  "categories_zh": [
+   "网站部署",
+   "内容创作"
+  ],
+  "categories_en": [
+   "Website Deployment",
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/landing-page-generator"
+ },
+ {
+  "id": "lark-unified",
+  "name_zh": "飞书套件",
+  "description_zh": "飞书/Lark 全能套件（消息、文档、表格、日历、任务、Wiki 等 11 个业务域）",
+  "description_en": "Lark/Feishu unified CLI: messaging, docs, sheets, calendar, tasks, wiki & more",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/lark-unified"
+ },
+ {
+  "id": "legal-logic-analysis",
+  "name_zh": "Legal Logic Analysis",
+  "description_zh": "系统化法律推理分析（管辖权、事实、争点、适用法律、风险评估）",
+  "description_en": "Systematic legal reasoning: jurisdiction, issues, law, risk & action",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/legal-logic-analysis"
+ },
+ {
+  "id": "lexiang-knowledge-base",
+  "name_zh": "乐享知识库",
+  "description_zh": "支持多源导入、多模态问答、PPT生成的原生Agentic知识库，深度解析图文与音视频，为Agent注入高质量、安全可控的知识",
+  "description_en": "An Agentic knowledge base with multi-source import, multi-modal Q&A, and PPT generation. It deeply parses text and multimedia, equipping Agents with high-quality, secure knowledge",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "2.0.3",
+  "path": "./skills/lexiang-knowledge-base"
+ },
+ {
+  "id": "libtv-skill",
+  "name_zh": "LibTV AI 创作",
+  "description_zh": "通过 LibTV AI 平台生成和编辑图片/视频，支持文生图、文生视频、风格迁移等",
+  "description_en": "Generate and edit images/videos via LibTV AI platform (text-to-image, text-to-video, style transfer)",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/libtv-skill"
+ },
+ {
+  "id": "lingxi-financialsearch-skill",
+  "name_zh": "国泰海通金融数据查询",
+  "description_zh": "国泰海通金融数据查询，自然语言查A股行情、财务、技术指标",
+  "description_en": "GTHT financial data search: A-share quotes, financials, technical indicators via natural language",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "1.11.0",
+  "path": "./skills/lingxi-financialsearch-skill"
+ },
+ {
+  "id": "llm-wiki",
+  "name_zh": "Karpathy LLM Wiki",
+  "description_zh": "用 LLM 增量构建和维护个人知识库 Wiki",
+  "description_en": "Build a persistent personal wiki with LLM-maintained knowledge",
+  "categories_zh": [
+   "效率工具",
+   "教育学习"
+  ],
+  "categories_en": [
+   "Productivity Tools",
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/llm-wiki"
+ },
+ {
+  "id": "macro-monitor",
+  "name_zh": "宏观数据监控",
+  "description_zh": "每日自动采集宏观经济数据和政策信息并推送",
+  "description_en": "Daily macro economic data monitoring and push notifications",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/macro-monitor"
+ },
+ {
+  "id": "market-researcher",
+  "name_zh": "市场调研",
+  "description_zh": "市场调研专家，提供市场分析、消费者洞察与机会评估",
+  "description_en": "Market research specialist for analysis, consumer insights, and sizing",
+  "categories_zh": [
+   "OPC·一人公司",
+   "信息资讯"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "News & Information"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/market-researcher"
+ },
+ {
+  "id": "marketing-skills",
+  "name_zh": "营销技能库",
+  "description_zh": "23个营销模块：CRO、SEO、文案、分析、投放、产品发布、社交媒体，含检查清单和即用模板",
+  "description_en": "23 marketing playbooks: CRO, SEO, copywriting, ads, social media — checklists and ready-to-use templates",
+  "categories_zh": [
+   "商业运营",
+   "内容创作"
+  ],
+  "categories_en": [
+   "Business Operations",
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/marketing-skills"
+ },
+ {
+  "id": "markitdown-skill",
+  "name_zh": "MarkItDown",
+  "description_zh": "文档转 Markdown(PDF/Word/PPT/图片OCR/音频转写/网页)",
+  "description_en": "Convert documents to Markdown (PDF, Word, PPT, images, audio, URLs)",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/markitdown-skill"
+ },
+ {
+  "id": "material-organizer",
+  "name_zh": "资料整理",
+  "description_zh": "批量导入链接/PDF/笔记/截图，自动提炼要点、按主题分类归档、生成结构化研究笔记",
+  "description_en": "Batch-import links, PDFs, notes & screenshots to auto-extract key points, classify by topic, and generate structured notes",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/material-organizer"
+ },
+ {
+  "id": "mcdonald-assistant",
+  "name_zh": "麦当劳点餐助手",
+  "description_zh": "支持麦当劳点餐下单、菜单与门店查询、优惠券领取和比价、订单状态跟踪，并可提供营养成分/热量搭配建议、活动咨询、积分查询与兑换。",
+  "description_en": "McDonalds China Ordering Assistant for menu browsing, coupon management, order placement, nutrition info, and loyalty points redemption via MCP Server.",
+  "categories_zh": [
+   "开发工具",
+   "生活服务"
+  ],
+  "categories_en": [
+   "Development Tools",
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/mcdonald-assistant"
+ },
+ {
+  "id": "mcp-builder",
+  "name_zh": "MCP开发指南",
+  "description_zh": "MCP 服务器开发指南，集成外部 API 和服务，支持 Python/Node",
+  "description_en": "Guide for creating MCP servers to integrate external APIs, supporting Python and Node/TypeScript",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/mcp-builder"
+ },
+ {
+  "id": "mcporter",
+  "name_zh": "MCP管理器",
+  "description_zh": "管理和调用 MCP 服务器与工具",
+  "description_en": "Manage and call MCP servers & tools",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/mcporter"
+ },
+ {
+  "id": "md-to-pdf-cjk",
+  "name_zh": "Markdown转PDF（CJK）",
+  "description_zh": "Markdown 转 PDF，原生支持中文/日文/韩文排版",
+  "description_en": "Convert Markdown to PDF with native CJK (Chinese/Japanese/Korean) text support",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/md-to-pdf-cjk"
+ },
+ {
+  "id": "meituan-coupon-workbuddy",
+  "name_zh": "美团红包助手",
+  "description_zh": "美团一键领券，覆盖外卖、团购、酒旅、休闲等多品类",
+  "description_en": "Meituan lifestyle assistant: one-tap coupons for food, hotel, travel & more",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/meituan-coupon-workbuddy"
+ },
+ {
+  "id": "meituan-huisheng-coupon",
+  "name_zh": "美团惠省优惠助手",
+  "description_zh": "帮用户自动领取美团优惠券并查询当日优惠活动，覆盖外卖、到店餐饮、休闲娱乐、酒旅等全品类",
+  "description_en": "Automatically claim Meituan coupons and browse today's deals across food delivery, dining, entertainment, travel, and more.",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/meituan-huisheng-coupon"
+ },
+ {
+  "id": "migraq",
+  "name_zh": "MigraQ",
+  "description_zh": "腾讯云迁移服务专家，支持跨云资源扫描、选型推荐、TCO 分析与迁移方案规划",
+  "description_en": "Tencent Cloud Migration expert with cross-cloud resource scanning, spec matching, TCO analysis, and migration planning",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.1.6",
+  "path": "./skills/migraq"
+ },
+ {
+  "id": "minimax-docx",
+  "name_zh": "Word 文档生成",
+  "description_zh": "Word 文档生成与编辑",
+  "description_en": "Generate and edit Word documents from scratch",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/minimax-docx"
+ },
+ {
+  "id": "minimax-pdf",
+  "name_zh": "PDF 文档生成",
+  "description_zh": "高质量 PDF 文档生成",
+  "description_en": "Generate high-quality designed PDF documents",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/minimax-pdf"
+ },
+ {
+  "id": "minimax-xlsx",
+  "name_zh": "Excel 文件处理",
+  "description_zh": "Excel 文件创建与分析",
+  "description_en": "Create, edit, and analyze Excel spreadsheets",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/minimax-xlsx"
+ },
+ {
+  "id": "model-usage",
+  "name_zh": "模型用量统计",
+  "description_zh": "通过 CodexBar CLI 统计各模型使用量和费用，支持当前模型或全量明细（仅 macOS）",
+  "description_en": "Summarize per-model AI usage and cost from CodexBar CLI, macOS only",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/model-usage"
+ },
+ {
+  "id": "multi-search-engine",
+  "name_zh": "多引擎搜索",
+  "description_zh": "集成 17 个搜索引擎（8 国内 + 9 国际），无需 API",
+  "description_en": "Multi search engine integration with 16 engines (7 CN + 9 Global). Supports adva...",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "2.1.3",
+  "path": "./skills/multi-search-engine"
+ },
+ {
+  "id": "my-novel-writer",
+  "name_zh": "小说创作助手",
+  "description_zh": "辅助创作长篇小说，支持人物设定、世界观管理和分章生成",
+  "description_en": "Novel writing with character management, worldbuilding & chapter generation",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/my-novel-writer"
+ },
+ {
+  "id": "nano-banana-pro",
+  "name_zh": "AI绘图",
+  "description_zh": "AI 图片生成与编辑（支持 4K）",
+  "description_en": "AI image generation & editing (up to 4K)",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/nano-banana-pro"
+ },
+ {
+  "id": "nano-pdf",
+  "name_zh": "轻量PDF编辑器",
+  "description_zh": "用自然语言编辑 PDF 文件",
+  "description_en": "Edit PDFs with natural language",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/nano-pdf"
+ },
+ {
+  "id": "neodata-financial-search",
+  "name_zh": "NeoData金融搜索服务",
+  "description_zh": "自然语言查询股票、基金、宏观、外汇、大宗商品等金融数据",
+  "description_en": "Natural language financial search for stocks, funds, macro, FX and commodities",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/neodata-financial-search"
+ },
+ {
+  "id": "netlify-deploy",
+  "name_zh": "Netlify Deploy",
+  "description_zh": "使用 Netlify CLI 部署和管理静态网站",
+  "description_en": "Deploy and manage Netlify sites with preview and production releases",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/netlify-deploy"
+ },
+ {
+  "id": "news-summary",
+  "name_zh": "新闻摘要",
+  "description_zh": "从国际 RSS 源获取新闻并生成摘要和语音播报",
+  "description_en": "Fetch and summarize news from international RSS feeds with voice support",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/news-summary"
+ },
+ {
+  "id": "note-organizer",
+  "name_zh": "Joplin笔记管理",
+  "description_zh": "基于 Joplin 的个人笔记管理与知识库工具",
+  "description_en": "Joplin-based personal note manager and knowledge base tool",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/note-organizer"
+ },
+ {
+  "id": "notebooklm-studio",
+  "name_zh": "NotebookLM Studio",
+  "description_zh": "NotebookLM 学习工作室：导入多种来源，生成播客、测验、抽认卡、思维导图等学习产物",
+  "description_en": "NotebookLM Studio: import sources and generate podcasts, quizzes, flashcards, mind maps and more",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "2.1.3",
+  "path": "./skills/notebooklm-studio"
+ },
+ {
+  "id": "notion",
+  "name_zh": "notion中文",
+  "description_zh": "notion中文描述",
+  "description_en": "notion english description",
+  "categories_zh": [
+   "办公协同",
+   "效率工具"
+  ],
+  "categories_en": [
+   "Collaboration",
+   "Productivity Tools"
+  ],
+  "version": "1.0.12",
+  "path": "./skills/notion"
+ },
+ {
+  "id": "novel",
+  "name_zh": "小说管理工具",
+  "description_zh": "在终端管理小说数据(章节、角色、情节)，支持导出和搜索",
+  "description_en": "Manage novel data (chapters, characters, plots) from terminal with export and search",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "2.0.0",
+  "path": "./skills/novel"
+ },
+ {
+  "id": "novel-writer",
+  "name_zh": "章节正文生成器",
+  "description_zh": "根据大纲和角色档案生成章节正文，支持风格控制和温度调节",
+  "description_en": "Generate novel chapters from outlines with voice profiles & character cards",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/novel-writer"
+ },
+ {
+  "id": "novel-writing",
+  "name_zh": "AI网文创作",
+  "description_zh": "AI长篇网文创作，解决上下文丢失、文风不一致等7大痛点",
+  "description_en": "AI web novel writing solving context loss, voice drift & 5 more pain points",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.2.1",
+  "path": "./skills/novel-writing"
+ },
+ {
+  "id": "nuwa-skill",
+  "name_zh": "女娲",
+  "description_zh": "蒸馏人物思维框架，生成可运行的人物 Skill",
+  "description_en": "Distill thinking frameworks from people and generate runnable persona Skills",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/nuwa-skill"
+ },
+ {
+  "id": "obsidian",
+  "name_zh": "obsidian",
+  "description_zh": "Obsidian 知识库管理与自动化",
+  "description_en": "Manage and automate Obsidian vaults",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/obsidian"
+ },
+ {
+  "id": "open-lesson",
+  "name_zh": "openLesson",
+  "description_zh": "苏格拉底式 AI 辅导：生成学习计划、音频对话式教学、诊断推理差距",
+  "description_en": "Socratic AI tutoring: generate learning plans, audio sessions, reasoning gap analysis",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/open-lesson"
+ },
+ {
+  "id": "open-novel-writing",
+  "name_zh": "开放小说创作助手",
+  "description_zh": "中文长篇小说创作助手，支持从想法到成书的模块化全流程",
+  "description_en": "Chinese novel creation assistant with modular worldbuilding-to-book workflow",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/open-novel-writing"
+ },
+ {
+  "id": "openai-image-gen",
+  "name_zh": "批量绘图",
+  "description_zh": "批量生成图片并创建图库",
+  "description_en": "Batch image generation with gallery view",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/openai-image-gen"
+ },
+ {
+  "id": "openai-whisper",
+  "name_zh": "本地语音转文字",
+  "description_zh": "本地语音转文字（无需 API 密钥）",
+  "description_en": "Local speech-to-text (no API key needed)",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/openai-whisper"
+ },
+ {
+  "id": "openai-whisper-api",
+  "name_zh": "语音转文字API",
+  "description_zh": "通过 OpenAI API 转录音频",
+  "description_en": "Transcribe audio via OpenAI Whisper API",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/openai-whisper-api"
+ },
+ {
+  "id": "openclaw-assets-to-workbuddy",
+  "name_zh": "OpenClaw记忆迁移",
+  "description_zh": "将 OpenClaw 资产迁移到 WorkBuddy（身份、记忆、技能、MCP、Bot 配置）",
+  "description_en": "Migrate OpenClaw assets to WorkBuddy (identity, memory, skills, MCP, bot configs)",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/openclaw-assets-to-workbuddy"
+ },
+ {
+  "id": "oracle",
+  "name_zh": "AI交叉审查",
+  "description_zh": "调用第二个 AI 模型交叉审查代码",
+  "description_en": "Cross-validate code with a second AI model",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/oracle"
+ },
+ {
+  "id": "outbound-engine",
+  "name_zh": "outbound-engine",
+  "description_zh": "自动化外拓邮件引擎，从 ICP 定义到邮件入站全流程",
+  "description_en": "Automated cold outbound engine from ICP definition to inbox delivery",
+  "categories_zh": [
+   "OPC·一人公司",
+   "办公协同"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Collaboration"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/outbound-engine"
+ },
+ {
+  "id": "ozon-1688-uploader",
+  "name_zh": "1688铺货Ozon",
+  "description_zh": "将1688商品铺货到Ozon平台，自动类目映射、图片翻译和商品上架",
+  "description_en": "List 1688 products on Ozon with auto category mapping, image translation & upload",
+  "categories_zh": [
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations"
+  ],
+  "version": "1.2.1",
+  "path": "./skills/ozon-1688-uploader"
+ },
+ {
+  "id": "paper-quick-reader",
+  "name_zh": "论文速读",
+  "description_zh": "输入论文PDF，秒出核心观点/方法/结论摘要，支持三档深度和多篇对比分析",
+  "description_en": "Input a paper PDF for instant core insights, methods & conclusions summary, with three depth modes and multi-paper comparison",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/paper-quick-reader"
+ },
+ {
+  "id": "pdfkit-py",
+  "name_zh": "腾讯文档 pdfkit",
+  "description_zh": "PDF全能工具箱，覆盖阅读分析、自然语言编辑、格式转换、表单处理、加密签名、OCR、IR等全场景",
+  "description_en": "All-in-one PDF toolkit: read, edit, convert, fill forms, encrypt, sign, OCR, and IR — 50 commands powered by pure Python",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/pdfkit-py"
+ },
+ {
+  "id": "peekaboo",
+  "name_zh": "macOS界面自动化",
+  "description_zh": "截取和自动化 macOS 界面操作",
+  "description_en": "Capture and automate macOS UI",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/peekaboo"
+ },
+ {
+  "id": "perplexity",
+  "name_zh": "Perplexity 搜索",
+  "description_zh": "通过 Perplexity API 进行 AI 联网搜索，返回带引用来源的答案，支持批量查询",
+  "description_en": "AI-powered web search via Perplexity API with cited answers and batch query support",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/perplexity"
+ },
+ {
+  "id": "plan-tracker",
+  "name_zh": "目标拆解与打卡助手",
+  "description_zh": "每日任务提醒+完成打卡+进度可视化+AI预警，支持ABC三档任务和游戏化激励",
+  "description_en": "Daily task reminders, check-ins, progress visualization & AI alerts with ABC three-tier tasks and gamified motivation",
+  "categories_zh": [
+   "教育学习",
+   "效率工具"
+  ],
+  "categories_en": [
+   "Education & Learning",
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/plan-tracker"
+ },
+ {
+  "id": "playwright-browser-automation",
+  "name_zh": "Playwright Browser Automation",
+  "description_zh": "直接调用 Playwright API 实现浏览器自动化（无需 MCP）",
+  "description_en": "Direct Playwright API browser automation: navigate, interact, screenshot, PDF",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "2.0.0",
+  "path": "./skills/playwright-browser-automation"
+ },
+ {
+  "id": "playwright-scraper-skill",
+  "name_zh": "Playwright Scraper",
+  "description_zh": "Playwright 隐身网页抓取，支持反爬绕过与验证码处理",
+  "description_en": "Playwright stealth web scraping with anti-bot bypass & CAPTCHA solving",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.2.0",
+  "path": "./skills/playwright-scraper-skill"
+ },
+ {
+  "id": "podcast-ops",
+  "name_zh": "podcast-ops",
+  "description_zh": "播客内容拆解流水线，一期节目生成 20+ 跨平台内容",
+  "description_en": "Podcast content repurposing pipeline, one episode to 20+ cross-platform pieces",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/podcast-ops"
+ },
+ {
+  "id": "porteden-email",
+  "name_zh": "PortEden Email",
+  "description_zh": "安全邮件管理，支持 Gmail/Outlook/Exchange 多账户",
+  "description_en": "Secure email management for Gmail, Outlook & Exchange across multiple accounts",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.7",
+  "path": "./skills/porteden-email"
+ },
+ {
+  "id": "pptx-generator",
+  "name_zh": "PPT 演示文稿",
+  "description_zh": "PowerPoint 演示文稿生成",
+  "description_en": "Generate and edit PowerPoint presentations",
+  "categories_zh": [
+   "OPC·一人公司",
+   "效率工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Productivity Tools"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/pptx-generator"
+ },
+ {
+  "id": "price-history",
+  "name_zh": "历史价格查询助手",
+  "description_zh": "封装慢慢买（manmanbuy.com）官方 MCP，按关键词搜索全网商品的参考好价、实时价格与隐藏优惠券，并基于返回数据判断当前价是否真实划算、识别先涨后降的虚假促销。纯只读，不替用户下单或领券；导购/返利链接如实披露。",
+  "description_en": "Wraps the Manmanbuy MCP to search reference deal prices, real-time prices and hidden coupons across Chinese e-commerce, then judges whether a current price is a genuine low or a fake 'raise-then-cut' promotion. Read-only, with full disclosure of affiliate links.",
+  "categories_zh": [
+   "效率工具",
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services",
+   "Productivity Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/price-history"
+ },
+ {
+  "id": "product-showcase-site",
+  "name_zh": "Product Showcase Site",
+  "description_zh": "为已有应用生成可部署的多页产品展示站",
+  "description_en": "Generate deployable product showcase sites for existing web apps",
+  "categories_zh": [
+   "网站部署",
+   "商业运营",
+   "内容创作"
+  ],
+  "categories_en": [
+   "Website Deployment",
+   "Business Operations",
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/product-showcase-site"
+ },
+ {
+  "id": "promo-creator-skills",
+  "name_zh": "Promo Creator",
+  "description_zh": "产品宣传片全流程制作，涵盖简报、分镜、素材、剪辑、配乐到交付",
+  "description_en": "End-to-end product promo video creation: brief, storyboard, assets, editing, BGM, and delivery",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/promo-creator-skills"
+ },
+ {
+  "id": "prompt-engineering-expert",
+  "name_zh": "提示词工程专家",
+  "description_zh": "提示词工程专家：编写、分析、优化提示词和 AI 指令，覆盖最佳实践与高级技巧",
+  "description_en": "Expert prompt engineering: write, analyze and optimize prompts and AI agent instructions",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/prompt-engineering-expert"
+ },
+ {
+  "id": "qcc-company",
+  "name_zh": "企查查（工商信息）",
+  "description_zh": "查询和核实企业工商登记信息，支持股权、财务、高管等全维度企业背调",
+  "description_en": "Query & verify corporate registration via Qichacha for due diligence",
+  "categories_zh": [
+   "OPC·一人公司",
+   "商业运营"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Business Operations"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/qcc-company"
+ },
+ {
+  "id": "qmd",
+  "name_zh": "笔记搜索",
+  "description_zh": "本地 Markdown 笔记搜索引擎",
+  "description_en": "Local search engine for Markdown notes",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/qmd"
+ },
+ {
+  "id": "qq-email",
+  "name_zh": "QQ邮箱",
+  "description_zh": "QQ邮箱收发邮件（IMAP/SMTP），支持发信、收信、查看正文",
+  "description_en": "Send & receive QQ Mail via IMAP/SMTP with Node.js scripts",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/qq-email"
+ },
+ {
+  "id": "qqmusic",
+  "name_zh": "QQ音乐",
+  "description_zh": "QQ音乐官方智能助手：搜索歌曲/专辑/歌单/MV/歌手，每日推荐，排行榜，AI歌单，听歌报告，AI解读",
+  "description_en": "QQ Music official AI assistant: search, daily recommendations, charts, AI playlists, listening reports, AI insights",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "0.0.2",
+  "path": "./skills/qqmusic"
+ },
+ {
+  "id": "react-native-dev",
+  "name_zh": "React Native 开发",
+  "description_zh": "React Native 跨平台开发指南",
+  "description_en": "React Native & Expo development guide",
+  "categories_zh": [
+   "OPC·一人公司",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/react-native-dev"
+ },
+ {
+  "id": "remotion-video-toolkit",
+  "name_zh": "Remotion 视频创作",
+  "description_zh": "用 React + Remotion 编写代码生成程序化视频，支持动画、字幕、3D、云端渲染",
+  "description_en": "Programmatic video creation with Remotion + React: animations, rendering, captions, 3D, cloud rendering",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.4.1",
+  "path": "./skills/remotion-video-toolkit"
+ },
+ {
+  "id": "responsiveness-check",
+  "name_zh": "Responsiveness Check",
+  "description_zh": "多视口响应式检查，定位页面布局断点问题",
+  "description_en": "Check responsive layouts across viewports and identify breakpoint issues",
+  "categories_zh": [
+   "网站部署",
+   "开发工具"
+  ],
+  "categories_en": [
+   "Website Deployment",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/responsiveness-check"
+ },
+ {
+  "id": "resume-assistant",
+  "name_zh": "简历助手",
+  "description_zh": "输入经历+目标岗位JD，生成针对性简历或润色改写，三维度防幻觉，支持中英双版和ATS友好PDF",
+  "description_en": "Input your experience + target JD to generate tailored resumes with anti-hallucination, bilingual output & ATS-friendly PDF",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/resume-assistant"
+ },
+ {
+  "id": "revenue-intelligence",
+  "name_zh": "revenue-intelligence",
+  "description_zh": "收入归因分析，销售通话洞察与客户报告自动生成",
+  "description_en": "Revenue attribution, sales call insights, and automated client report generation",
+  "categories_zh": [
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/revenue-intelligence"
+ },
+ {
+  "id": "sag",
+  "name_zh": "文字转语音",
+  "description_zh": "文字转语音（ElevenLabs）",
+  "description_en": "Text-to-speech powered by ElevenLabs",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/sag"
+ },
+ {
+  "id": "sales-pipeline",
+  "name_zh": "sales-pipeline",
+  "description_zh": "销售管道自动化，匿名访客转化、沉睡交易激活与 ICP 学习",
+  "description_en": "Sales pipeline automation: anonymous visitor routing, deal resurrection, ICP learning",
+  "categories_zh": [
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/sales-pipeline"
+ },
+ {
+  "id": "sales-playbook",
+  "name_zh": "sales-playbook",
+  "description_zh": "基于价值的定价与销售剧本，通话分析与报价打包",
+  "description_en": "Value-based pricing playbook with call analysis and tiered packaging",
+  "categories_zh": [
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/sales-playbook"
+ },
+ {
+  "id": "seo-ops",
+  "name_zh": "seo-ops",
+  "description_zh": "SEO 运营自动化，内容攻击简报、GSC 优化与趋势侦察",
+  "description_en": "SEO operations: content attack briefs, GSC optimization, and trend scouting",
+  "categories_zh": [
+   "OPC·一人公司",
+   "商业运营"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Business Operations"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/seo-ops"
+ },
+ {
+  "id": "setup-pre-commit",
+  "name_zh": "setup-pre-commit",
+  "description_zh": "为 JS/TS 项目配置 Husky pre-commit hooks（lint-staged + Prettier + 类型检查 + 测试）",
+  "description_en": "Set up Husky pre-commit hooks with lint-staged, Prettier, type checking, and tests",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/setup-pre-commit"
+ },
+ {
+  "id": "shader-dev",
+  "name_zh": "GLSL Shader 开发",
+  "description_zh": "GLSL Shader 视觉效果开发",
+  "description_en": "GLSL shader techniques for stunning visual effects",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/shader-dev"
+ },
+ {
+  "id": "shippage",
+  "name_zh": "ShipPage",
+  "description_zh": "将 HTML 或 Markdown 快速发布为公网网页",
+  "description_en": "Publish HTML or Markdown instantly as a public webpage",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.2.0",
+  "path": "./skills/shippage"
+ },
+ {
+  "id": "shopify-admin-api",
+  "name_zh": "Shopify Admin API",
+  "description_zh": "Shopify Admin REST API 完整封装：订单、商品、库存、客户全管理",
+  "description_en": "Shopify Admin REST API for orders, products, inventory & customer management",
+  "categories_zh": [
+   "OPC·一人公司",
+   "商业运营",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Business Operations",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/shopify-admin-api"
+ },
+ {
+  "id": "shopping-price-drop-coupon-scout",
+  "name_zh": "价格优惠监控助手",
+  "description_zh": "为用户指定的商品提供只读的价格监控与优惠券汇总：设置目标价与提醒频率，输出价格监控清单、可用优惠券/促销码和降价提醒文案。全程不登录账号、不加购物车、不下单、不处理支付。",
+  "description_en": "Read-only price monitoring and coupon roundup for the products you specify: set a target price and alert cadence, get a watch list, available coupons/promo codes and ready-to-use price-drop alerts. Never logs in, adds to cart, checks out or handles payment.",
+  "categories_zh": [
+   "效率工具",
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services",
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/shopping-price-drop-coupon-scout"
+ },
+ {
+  "id": "sino-drug-instructions-search",
+  "name_zh": "药品说明书检索",
+  "description_zh": "药品说明书与用药信息检索：支持自然语言查询适应症、禁忌、用法用量、不良反应、注意事项、成分、规格与厂家等；也可根据症状或疾病查找相关药品。",
+  "description_en": "Drug labeling & medication info search: natural-language queries for indications, contraindications, dosage, adverse reactions, precautions, ingredients, strength, and manufacturers; or find candidate drugs by symptom or disease.",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.4",
+  "path": "./skills/sino-drug-instructions-search"
+ },
+ {
+  "id": "skill-creator",
+  "name_zh": "技能创建指南",
+  "description_zh": "创建和维护自定义技能的指南",
+  "description_en": "Guide for creating custom skills",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "0.1.0",
+  "path": "./skills/skill-creator"
+ },
+ {
+  "id": "skill-scanner",
+  "name_zh": "Skill安全扫描（朱雀实验室）",
+  "description_zh": "朱雀实验室出品，Skill 安全风险扫描",
+  "description_en": "Tencent Zhuque skill security scanner (local-only)",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/skill-scanner"
+ },
+ {
+  "id": "skill-vetter",
+  "name_zh": "skill-vetter",
+  "description_zh": "安装前审查技能的安全性",
+  "description_en": "Security-first skill vetting before install",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/skill-vetter"
+ },
+ {
+  "id": "skills-security-check",
+  "name_zh": "Skill安全审计（云鼎实验室）",
+  "description_zh": "腾讯云鼎出品，Skill 安全审计工具",
+  "description_en": "Scan a third-party Claude Code skill for security risks before enabling it. Use...",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/skills-security-check"
+ },
+ {
+  "id": "skyline",
+  "name_zh": "skyline渲染引擎",
+  "description_zh": "微信小程序 Skyline 渲染引擎（组件、动画、路由、样式）",
+  "description_en": "WeChat Mini Program Skyline engine (components, animations, routes, styles)",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/skyline"
+ },
+ {
+  "id": "smart-page",
+  "name_zh": "腾讯文档智能页面",
+  "description_zh": "腾讯文档智能页面，生成可编辑可分享的在线汇报网页内容",
+  "description_en": "Create interactive Tencent Docs smart pages for reports and presentations",
+  "categories_zh": [
+   "办公协同",
+   "内容创作"
+  ],
+  "categories_en": [
+   "Collaboration",
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/smart-page"
+ },
+ {
+  "id": "smooth-browser",
+  "name_zh": "Smooth Browser",
+  "description_zh": "Smooth.sh 云端 AI 浏览器代理，自然语言驱动网页操作",
+  "description_en": "Smooth.sh cloud AI browser agent with natural language web automation",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "0.1.0",
+  "path": "./skills/smooth-browser"
+ },
+ {
+  "id": "songsee",
+  "name_zh": "音频可视化",
+  "description_zh": "从音频生成频谱图和可视化",
+  "description_en": "Generate spectrograms from audio",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/songsee"
+ },
+ {
+  "id": "stagehand-browser-cli",
+  "name_zh": "Stagehand Browser CLI",
+  "description_zh": "Stagehand CLI 自然语言浏览器自动化（支持本地/云端）",
+  "description_en": "Stagehand CLI natural language browser automation (local or cloud)",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/stagehand-browser-cli"
+ },
+ {
+  "id": "static-app",
+  "name_zh": "Static App",
+  "description_zh": "将静态网站或前端构建产物部署到 Static.app",
+  "description_en": "Deploy static websites and frontend builds to Static.app hosting",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.0.4",
+  "path": "./skills/static-app"
+ },
+ {
+  "id": "stealth-browser",
+  "name_zh": "Stealth Browser",
+  "description_zh": "四层反检测浏览器自动化，支持隐身登录与验证码绕过",
+  "description_en": "4-layer anti-detection browser automation with stealth login & CAPTCHA bypass",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/stealth-browser"
+ },
+ {
+  "id": "stock-analysis",
+  "name_zh": "Stock Analysis",
+  "description_zh": "股票与加密货币分析（8维评分、组合管理、趋势扫描、传闻探测）",
+  "description_en": "Stock & crypto analysis with 8-dim scoring, portfolio, trend & rumor scanning",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "6.2.1",
+  "path": "./skills/stock-analysis"
+ },
+ {
+  "id": "stock-analyzer",
+  "name_zh": "股票综合分析器",
+  "description_zh": "基于东方财富的全球股票三维分析（基本面、新闻面、资金面）",
+  "description_en": "Global stock 3D analysis via EastMoney: fundamentals, news & capital flow",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/stock-analyzer"
+ },
+ {
+  "id": "study-planner",
+  "name_zh": "学习规划师",
+  "description_zh": "输入目标+截止日+每日时长，输出分阶段学习计划和每日任务清单，支持打卡和进度追踪",
+  "description_en": "Input your goal, deadline & daily hours to get a phased study plan with daily tasks, check-ins & progress tracking",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/study-planner"
+ },
+ {
+  "id": "summarize",
+  "name_zh": "内容总结",
+  "description_zh": "总结网页、PDF、音频和视频内容",
+  "description_en": "Summarize web pages, PDFs, audio & video",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/summarize"
+ },
+ {
+  "id": "taobao",
+  "name_zh": "全网比价（买手）",
+  "description_zh": "全网比价：淘宝/京东/拼多多多平台商品价格与优惠券查询",
+  "description_en": "Cross-platform product price & coupon comparison across major Chinese e-commerce sites",
+  "categories_zh": [
+   "生活服务",
+   "商业运营"
+  ],
+  "categories_en": [
+   "Lifestyle Services",
+   "Business Operations"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/taobao"
+ },
+ {
+  "id": "tapd-openapi",
+  "name_zh": "TAPD",
+  "description_zh": "TAPD 项目管理平台操作（需求、缺陷、任务、迭代、Wiki、评论、工时、附件）",
+  "description_en": "TAPD project management (stories, bugs, tasks, iterations, wiki, comments, timesheets, attachments)",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/tapd-openapi"
+ },
+ {
+  "id": "task-alignment",
+  "name_zh": "任务对齐",
+  "description_zh": "把模糊想法对齐成可独立交付的任务契约",
+  "description_en": "Turn a rough idea into an alignment-grade task contract",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/task-alignment"
+ },
+ {
+  "id": "task-implement",
+  "name_zh": "任务执行",
+  "description_zh": "作为用户代理自主执行任务并独立验收交付",
+  "description_en": "Run a task autonomously as the user's proxy with independent verification",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/task-implement"
+ },
+ {
+  "id": "tavily",
+  "name_zh": "Tavily AI Search",
+  "description_zh": "AI优化的网络搜索引擎，支持智能摘要、领域过滤和深度研究",
+  "description_en": "AI-optimized web search with answer summaries, domain filtering & deep research",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/tavily"
+ },
+ {
+  "id": "tdd",
+  "name_zh": "tdd",
+  "description_zh": "测试驱动开发：红→绿→重构，以行为测试驱动实现",
+  "description_en": "Test-driven development with red-green-refactor loop and behavior-first testing",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/tdd"
+ },
+ {
+  "id": "tdesign-miniprogram",
+  "name_zh": "TDesign 微信小程序组件",
+  "description_zh": "TDesign 微信小程序组件库（60+ 组件、主题定制、AI 聊天）",
+  "description_en": "TDesign WeChat Mini Program UI components, themes & AI chat",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/tdesign-miniprogram"
+ },
+ {
+  "id": "teachany",
+  "name_zh": "TeachAny",
+  "description_zh": "K12 互动课件开发技能：用于制作或优化学科课件、教学动画、AI 学伴、TTS、知识图谱、PBL 学习路径与 TeachAny 发布。",
+  "description_en": "Create K-12 interactive lesson pages, animations, AI tutor, TTS, knowledge graphs & PBL paths for TeachAny",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "7.14.1",
+  "path": "./skills/teachany"
+ },
+ {
+  "id": "team-ops",
+  "name_zh": "team-ops",
+  "description_zh": "团队绩效审计与会议行动项提取，识别 A/B/C 员工",
+  "description_en": "Team performance audit and meeting action extraction, identify A/B/C players",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/team-ops"
+ },
+ {
+  "id": "tencent-campus-recruit",
+  "name_zh": "tencent-campus-recruit",
+  "description_zh": "腾讯校招流程引导、岗位推荐、简历优化与面试辅导助手",
+  "description_en": "Tencent campus recruiting assistant for job search, resume optimization and interview preparation",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.6",
+  "path": "./skills/tencent-campus-recruit"
+ },
+ {
+  "id": "tencent-docs",
+  "name_zh": "腾讯文档",
+  "description_zh": "腾讯文档在线云文档平台，创建、编辑、管理多种类型文档",
+  "description_en": "Tencent Docs cloud platform for creating, editing & managing online documents",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.36",
+  "path": "./skills/tencent-docs"
+ },
+ {
+  "id": "tencent-esign-contract",
+  "name_zh": "腾讯电子签",
+  "description_zh": "合同起草、审查、对比、法规检索轻松搞定，AI秒级响应，专业输出，效率翻倍，做你最安心的合同智能助手。",
+  "description_en": "Draft, review, compare contracts and find regulations—all in one AI assistant. Fast, professional, and twice as efficient. The contract companion you can truly trust.",
+  "categories_zh": [
+   "OPC·一人公司",
+   "效率工具",
+   "办公协同"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Productivity Tools",
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/tencent-esign-contract"
+ },
+ {
+  "id": "tencent-meeting-skill",
+  "name_zh": "腾讯会议",
+  "description_zh": "腾讯会议管理（预约、录制、转写、纪要）",
+  "description_en": "Tencent Meeting management (schedule, recording, transcription)",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.10",
+  "path": "./skills/tencent-meeting-skill"
+ },
+ {
+  "id": "tencent-music-campus-recruit",
+  "name_zh": "腾讯校园招聘",
+  "description_zh": "腾讯音乐优先的招聘流程引导、岗位推荐、简历优化与面试辅导助手",
+  "description_en": "Tencent Music campus recruiting assistant for job search, resume optimization and interview prep",
+  "categories_zh": [
+   "办公协同",
+   "教育学习"
+  ],
+  "categories_en": [
+   "Collaboration",
+   "Education & Learning"
+  ],
+  "version": "1.0.7",
+  "path": "./skills/tencent-music-campus-recruit"
+ },
+ {
+  "id": "tencent-musician-skills",
+  "name_zh": "腾讯音乐人AI助手",
+  "description_zh": "专门为腾讯音乐人打造的音乐智能体，提供智能数据分析、站外宣推建议等一站式服务",
+  "description_en": "AI assistant for Tencent musicians with data analysis and promotion diagnosis.",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/tencent-musician-skills"
+ },
+ {
+  "id": "tencent-news",
+  "name_zh": "腾讯新闻",
+  "description_zh": "7×24 新闻搜索工具，聚焦国内外热点，支持热榜、早晚报、实时资讯及领域新闻查询。",
+  "description_en": "7×24 news search tool focused on China and global hot topics, supporting rankings, briefings, real-time feeds, and domain news queries.",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.1.0",
+  "path": "./skills/tencent-news"
+ },
+ {
+  "id": "tencent-rumor-refuter",
+  "name_zh": "腾讯辟谣助手",
+  "description_zh": "面向腾讯相关传闻的辟谣辅助 Skill，结合内部参考与实时联网核查，给出结论、事实依据和防诈提醒，并生成可分享卡片。",
+  "description_en": "A Tencent rumor-refuting assistant that checks Tencent-related claims with references and web verification, then produces a clear verdict, evidence, safety tips, and a share card.",
+  "categories_zh": [
+   "信息资讯",
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations",
+   "News & Information"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/tencent-rumor-refuter"
+ },
+ {
+  "id": "tencent-ssv-techforgood",
+  "name_zh": "腾讯技术公益智能助手",
+  "description_zh": "专注公益机构数字化赋能的智能助手，围绕腾讯技术公益数字工具箱（techforgood.qq.com）为社会组织匹配免费或低成本数字化产品，支持需求诊断、产品推荐、申领指引、数字化实施参考与必要的机构合规边界提示。当用户提到公益机构数字化、社会组织工具选型、技术公益工具箱、公益虾时使用。",
+  "description_en": "Tencent Tech for Good digital assistant for NGO empowerment. Matches nonprofits with free or low-cost digital tools from the Tencent Tech for Good Toolkit (techforgood.qq.com) through interactive needs diagnosis, smart product recommendations, application guidance, and implementation references with compliance reminders.",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.4.0",
+  "path": "./skills/tencent-ssv-techforgood"
+ },
+ {
+  "id": "tencent-survey",
+  "name_zh": "腾讯问卷",
+  "description_zh": "腾讯问卷操作（创建、修改、逻辑设置、统计）",
+  "description_en": "Tencent Survey operations (create, edit, logic settings, view statistical analysis of various surveys)\"",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.1.1",
+  "path": "./skills/tencent-survey"
+ },
+ {
+  "id": "tencent-weather",
+  "name_zh": "tencent-weather",
+  "description_zh": "中国各地实时天气和天气预报信息查询，覆盖市级和区县级行政区",
+  "description_en": "Weather information lookup for Chinese cities and counties",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/tencent-weather"
+ },
+ {
+  "id": "tencent-yuanbao-gaokao-regional-passing-scores",
+  "name_zh": "元宝高考通-地区分数线查询",
+  "description_zh": "高考地区分数线信息检索助手。当用户询问各省份历年高考录取分数线、录取批次或对应排名时使用，支持按地区、年份、选科和批次组合查询，并自动适配各省新老高考政策差异。",
+  "description_en": "An information retrieval assistant for regional Gaokao admission score lines. Use it when a user asks about a province's historical admission cut-off scores, admission batches, or corresponding rankings. Supports queries by region, year, subject choice and batch, and automatically adapts to each province's old and new Gaokao reform policies.",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/tencent-yuanbao-gaokao-regional-passing-scores"
+ },
+ {
+  "id": "tencent-yuanbao-gaokao-score-to-rank-lookup",
+  "name_zh": "元宝高考通-一分一段查询",
+  "description_zh": "高考一分一段信息检索助手。当用户想根据分数查询全省排名位次、根据位次估算对应分数区间，或获取某省份某年份的一分一段表时使用，支持按地区、年份、选科组合查询并自动适配新老高考政策。",
+  "description_en": "An information retrieval assistant for Gaokao score-to-rank tables. Use it when a user wants to look up a province-wide ranking by score, estimate the score range for a given ranking, or obtain a province's score-segment table for a specific year. Supports queries by region, year and subject choice with automatic adaptation to old and new Gaokao policies.",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/tencent-yuanbao-gaokao-score-to-rank-lookup"
+ },
+ {
+  "id": "tencent-yuanbao-standard-search",
+  "name_zh": "元宝搜索标准版",
+  "description_zh": "元宝搜索标准版skill以互联网全网公开资源为基础，叠加腾讯优质内容生态，结合元宝APP联网搜索应用实践，从数据收录到智能检索召回，全链路构建AI友好搜索引擎。",
+  "description_en": "Real-time web search via TencentCloud WSA API with keyword, site & time filters",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/tencent-yuanbao-standard-search"
+ },
+ {
+  "id": "tencent-yunzhi",
+  "name_zh": "腾讯云知（乐享）",
+  "description_zh": "腾讯云知平台一站式操作（检索、新建、上传、编辑、下载）",
+  "description_en": "Tencent Yunzhi all-in-one assistant — search, create, upload, edit, and download",
+  "categories_zh": [
+   "办公协同",
+   "信息资讯"
+  ],
+  "categories_en": [
+   "Collaboration",
+   "News & Information"
+  ],
+  "version": "1.3.0",
+  "path": "./skills/tencent-yunzhi"
+ },
+ {
+  "id": "tencentcloud-cls",
+  "name_zh": "腾讯云日志服务CLS",
+  "description_zh": "腾讯云日志服务 CLS 助手，提供日志检索、资源管理、指标查询和告警运维能力",
+  "description_en": "Tencent Cloud Log Service (CLS) operations assistant for log search, resource management, metrics query, and alerting operations",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.1.0",
+  "path": "./skills/tencentcloud-cls"
+ },
+ {
+  "id": "tencentcloud-cos",
+  "name_zh": "腾讯云COS",
+  "description_zh": "腾讯云 COS 对象存储、数据万象数据智能处理、MetaInsight多模态检索、知识库搭建",
+  "description_en": "Tencent Cloud COS Object Storage, CI Data Intelligence Processing, MetaInsight Multi-modal Retrieval, Knowledge Base Setup",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.1.5",
+  "path": "./skills/tencentcloud-cos"
+ },
+ {
+  "id": "tencentcloud-ocr",
+  "name_zh": "腾讯云通用文字识别（高精度版）",
+  "description_zh": "调用腾讯云OCR通用文字识别（高精度版）接口，对图片中的文字进行高精度识别。支持中英文、数字和特殊字符识别，适用于文字较多、版式复杂的场景。支持图片URL、Base64、PDF输入，可返回单字信息和文字框位置。内含简历结构化解析指引。",
+  "description_en": "High-accuracy OCR powered by Tencent Cloud GeneralAccurateOCR API. Recognizes Chinese, English, numbers and special characters from images. Supports image URL, Base64, and PDF input with optional per-character positioning.",
+  "categories_zh": [
+   "开发工具",
+   "效率工具"
+  ],
+  "categories_en": [
+   "Development Tools",
+   "Productivity Tools"
+  ],
+  "version": "1.0.4",
+  "path": "./skills/tencentcloud-ocr"
+ },
+ {
+  "id": "tencentcloud-ocr-extractdocagent",
+  "name_zh": "腾讯云实时文档抽取Agent",
+  "description_zh": "调用腾讯云实时文档抽取Agent接口，支持从图片/PDF中按自定义字段名称进行结构化信息抽取。支持KV对和表格字段两种抽取类型，可通过字段提示词提升准确性。适用于合同、发票、报告等文档的自动信息提取。",
+  "description_en": "Tencent Cloud ExtractDocAgent API for structured information extraction from images/PDFs. Supports custom field names with KV-pair and table field extraction types. Ideal for contracts, invoices, and reports.",
+  "categories_zh": [
+   "开发工具",
+   "效率工具"
+  ],
+  "categories_en": [
+   "Development Tools",
+   "Productivity Tools"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/tencentcloud-ocr-extractdocagent"
+ },
+ {
+  "id": "tencentcloud-ocr-general",
+  "name_zh": "腾讯云广告文字识别",
+  "description_zh": "调用腾讯云OCR广告文字识别接口，支持中英文、横排竖排及倾斜场景的图片文字识别，支持90/180/270度翻转场景识别。返回文本框四顶点坐标和置信度。适用于广告、海报等多方向文字场景。",
+  "description_en": "Tencent Cloud AdvertiseOCR API for text recognition in images. Supports horizontal, vertical, tilted, and rotated (90/180/270 degree) text recognition with polygon coordinates and confidence scores.",
+  "categories_zh": [
+   "开发工具",
+   "效率工具"
+  ],
+  "categories_en": [
+   "Development Tools",
+   "Productivity Tools"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/tencentcloud-ocr-general"
+ },
+ {
+  "id": "tencentcloud-ocr-questionmarkagent",
+  "name_zh": "腾讯云试题批改Agent",
+  "description_zh": "调用腾讯云试题批改Agent接口，面向K12教育场景，支持整卷/单题端到端批改，包含试卷切题、手写答案识别、正误判定、错误分析和知识点输出。支持深度思考模式和多种图片/PDF格式输入。",
+  "description_en": "Tencent Cloud Question Mark Agent for K12 education. Supports full-paper and single-question grading with handwriting recognition, answer comparison, error analysis, and knowledge point extraction.",
+  "categories_zh": [
+   "开发工具",
+   "效率工具"
+  ],
+  "categories_en": [
+   "Development Tools",
+   "Productivity Tools"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/tencentcloud-ocr-questionmarkagent"
+ },
+ {
+  "id": "tencentcloud-ocr-recognizetableaccurate",
+  "name_zh": "腾讯云表格识别v3",
+  "description_zh": "调用腾讯云表格识别v3接口，支持常规表格、无线表格、多表格、嵌套表格和旋转表格的识别。返回每个单元格的文字内容，支持导出为Excel文件。适用于各类复杂表格图片/PDF的结构化提取。",
+  "description_en": "Tencent Cloud RecognizeTableAccurateOCR API for table recognition. Supports bordered, borderless, nested, multi-table, and rotated table images/PDFs with Excel export capability.",
+  "categories_zh": [
+   "开发工具",
+   "效率工具"
+  ],
+  "categories_en": [
+   "Development Tools",
+   "Productivity Tools"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/tencentcloud-ocr-recognizetableaccurate"
+ },
+ {
+  "id": "tencentmap-lbs-skill",
+  "name_zh": "腾讯地图",
+  "description_zh": "腾讯地图位置服务，支持POI搜索、路径规划、旅游规划、周边搜索，轨迹数据可视化和地图数据可视化",
+  "description_en": "Tencent Maps LBS for POI search, routing, travel planning, and trail maps",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/tencentmap-lbs-skill"
+ },
+ {
+  "id": "tencentmap-map-assistant",
+  "name_zh": "tencentmap-map-assistant",
+  "description_zh": "腾讯地图助手，支持地点搜索、路线规划、旅游攻略和地图可视化",
+  "description_en": "Tencent Map Assistant for POI search, route planning, travel guides & map viz",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.4.4",
+  "path": "./skills/tencentmap-map-assistant"
+ },
+ {
+  "id": "tencentos-expert",
+  "name_zh": "TencentOS运维助手",
+  "description_zh": "TencentOS 服务器运维诊断助手，排查磁盘/网络/CPU/内存/安全问题",
+  "description_en": "TencentOS Server ops assistant for disk, network, CPU, memory & security diagnostics",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "2.0.1",
+  "path": "./skills/tencentos-expert"
+ },
+ {
+  "id": "the-entrepreneurship-handbook",
+  "name_zh": "创业可以学",
+  "description_zh": "服务创业者和管理者，解答创业/商业/管理问题，引发深度思考",
+  "description_en": "Business Q&A for founders and managers, with reflective follow-up questions",
+  "categories_zh": [
+   "OPC·一人公司",
+   "教育学习"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/the-entrepreneurship-handbook"
+ },
+ {
+  "id": "things-mac",
+  "name_zh": "Things任务",
+  "description_zh": "管理 Things 3 任务和项目",
+  "description_en": "Manage Things 3 tasks and projects",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/things-mac"
+ },
+ {
+  "id": "tmux",
+  "name_zh": "tmux",
+  "description_zh": "远程控制 tmux 交互式终端会话",
+  "description_en": "Remote-control tmux terminal sessions",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/tmux"
+ },
+ {
+  "id": "travel-cn",
+  "name_zh": "travel-cn",
+  "description_zh": "聚合去哪儿、携程、飞猪，查机票、酒店、火车票、景点门票",
+  "description_en": "Search flights, hotels and train tickets via Qunar, Ctrip and Fliggy",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/travel-cn"
+ },
+ {
+  "id": "travel-planning",
+  "name_zh": "travel-planning",
+  "description_zh": "行程规划：多城市路线、预算优化、打包清单、签证时间表",
+  "description_en": "Plan trips with itineraries, multi-city routing, budget optimization and packing lists",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/travel-planning"
+ },
+ {
+  "id": "trello",
+  "name_zh": "trello",
+  "description_zh": "管理 Trello 看板、列表和卡片",
+  "description_en": "Manage Trello boards, lists, and cards",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/trello"
+ },
+ {
+  "id": "trip-planner-generator",
+  "name_zh": "旅行行程规划",
+  "description_zh": "通过交互式问答帮你生成结构化的旅行行程：逐日安排、住宿与交通、预算明细、行前清单和注意事项，一次产出可直接参考的 Markdown 行程文档。适合国内短途与亲子出行的对话式规划。",
+  "description_en": "Generate a structured travel itinerary through interactive Q&A — day-by-day plans, lodging and transport, budget breakdown, packing list and travel tips, all in a ready-to-use Markdown document.",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/trip-planner-generator"
+ },
+ {
+  "id": "tutor-skills",
+  "name_zh": "tutor-skills",
+  "description_zh": "将文档/代码转为 Obsidian 学习库，自动出题、测验并跟踪掌握度",
+  "description_en": "Turn PDFs/docs/code into Obsidian study vaults with quizzes and progress tracking",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/tutor-skills"
+ },
+ {
+  "id": "university-applications",
+  "name_zh": "命理大师",
+  "description_zh": "全体系命理顾问，融合八字、紫微斗数、奇门遁甲、六爻、梅花易数、塔罗、星盘、风水等。支持排盘、占卜、择吉、合婚、每日运程与 HTML 报告生成。",
+  "description_en": "All-in-one Chinese astrology skill covering BaZi, ZiWei DouShu, Qi Men Dun Jia, I Ching divination, Tarot, astrology, and feng shui. Supports chart reading, divination, timing selection, compatibility analysis, daily fortune, and HTML report generation.",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.2.1",
+  "path": "./skills/university-applications"
+ },
+ {
+  "id": "us-stock-analysis",
+  "name_zh": "US Stock Analysis",
+  "description_zh": "美股综合分析（基本面、技术面、估值、对比报告）",
+  "description_en": "US stock analysis: fundamentals, technicals, valuation & comparison reports",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "0.1.2",
+  "path": "./skills/us-stock-analysis"
+ },
+ {
+  "id": "vercel-deploy",
+  "name_zh": "Vercel Deploy",
+  "description_zh": "部署和管理 Vercel 项目、环境变量与日志",
+  "description_en": "Deploy and manage Vercel projects, environments, status and logs",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/vercel-deploy"
+ },
+ {
+  "id": "video-frames",
+  "name_zh": "视频截帧",
+  "description_zh": "从视频提取帧或短片段",
+  "description_en": "Extract frames or clips from videos",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/video-frames"
+ },
+ {
+  "id": "vip-skill",
+  "name_zh": "唯品会技能集",
+  "description_zh": "唯品会购物助手，整合商品搜索、详情查询、促销活动、图片搜索等一站式购物服务",
+  "description_en": "Vipshop shopping assistant with product search, details, promotions & image search",
+  "categories_zh": [
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services"
+  ],
+  "version": "1.0.6",
+  "path": "./skills/vip-skill"
+ },
+ {
+  "id": "wacli",
+  "name_zh": "WhatsApp",
+  "description_zh": "发送 WhatsApp 消息和同步历史",
+  "description_en": "Send WhatsApp messages & sync history",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/wacli"
+ },
+ {
+  "id": "weather",
+  "name_zh": "weather",
+  "description_zh": "查询天气预报，无需 API 密钥",
+  "description_en": "Weather forecasts, no API key needed",
+  "categories_zh": [],
+  "categories_en": [],
+  "version": "1.0.0",
+  "path": "./skills/weather"
+ },
+ {
+  "id": "weather-open-meteo",
+  "name_zh": "天气查询",
+  "description_zh": "基于 Open-Meteo 公共 API 查询全球任意地点的当前天气与未来 7 天预报，无需 API Key；支持城市名或经纬度查询，Open-Meteo 请求失败时自动降级到 wttr.in。",
+  "description_en": "Query current weather and 7-day forecast for any location worldwide via the free Open-Meteo API (no API key). Supports city name or coordinates, with automatic fallback to wttr.in.",
+  "categories_zh": [
+   "信息资讯",
+   "生活服务"
+  ],
+  "categories_en": [
+   "Lifestyle Services",
+   "News & Information"
+  ],
+  "version": "0.1.7",
+  "path": "./skills/weather-open-meteo"
+ },
+ {
+  "id": "web-access",
+  "name_zh": "Web Access（浏览器自动化）",
+  "description_zh": "CDP 直连本地 Chrome，智能调度联网工具，支持登录态、并行批量操作",
+  "description_en": "CDP-based web access: search, scrape, login-aware browsing, parallel ops",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "2.5.2",
+  "path": "./skills/web-access"
+ },
+ {
+  "id": "web-deploy",
+  "name_zh": "Web Deploy",
+  "description_zh": "跨 Vercel、Railway、GitHub Pages 的通用 Web 部署指南",
+  "description_en": "Build, preview and deploy web projects across common hosting targets",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/web-deploy"
+ },
+ {
+  "id": "web-deploy-github",
+  "name_zh": "Web Deploy GitHub Pages",
+  "description_zh": "创建并部署单页静态网站到 GitHub Pages",
+  "description_en": "Create and deploy single-page static websites to GitHub Pages",
+  "categories_zh": [
+   "网站部署"
+  ],
+  "categories_en": [
+   "Website Deployment"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/web-deploy-github"
+ },
+ {
+  "id": "web-performance-audit",
+  "name_zh": "Web Performance Audit",
+  "description_zh": "部署后网站性能审计，检查核心指标与加载瓶颈",
+  "description_en": "Audit deployed site performance, Core Web Vitals and loading bottlenecks",
+  "categories_zh": [
+   "网站部署",
+   "开发工具"
+  ],
+  "categories_en": [
+   "Website Deployment",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/web-performance-audit"
+ },
+ {
+  "id": "web-scraper",
+  "name_zh": "Web Scraper",
+  "description_zh": "多策略五阶段网页抓取管道（HTTP/解析/渲染/清洗/LLM提取）",
+  "description_en": "Multi-strategy 5-stage web scraping pipeline with cascade fallback",
+  "categories_zh": [
+   "效率工具"
+  ],
+  "categories_en": [
+   "Productivity Tools"
+  ],
+  "version": "0.1.1",
+  "path": "./skills/web-scraper"
+ },
+ {
+  "id": "web-search-exa",
+  "name_zh": "Exa 网络搜索",
+  "description_zh": "基于 Exa 的神经网络搜索引擎，语义搜索、内容提取与深度研究",
+  "description_en": "Neural web search via Exa MCP: semantic search, content extraction & deep research",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "2.0.1",
+  "path": "./skills/web-search-exa"
+ },
+ {
+  "id": "wechat-article-pro",
+  "name_zh": "微信公众号文章发布",
+  "description_zh": "公众号长文写作+AI封面+自动发草稿（刘润风格、3000-5000字）",
+  "description_en": "WeChat Official Account long-form writing with AI cover & auto-publish to drafts",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/wechat-article-pro"
+ },
+ {
+  "id": "wechat-article-search",
+  "name_zh": "wechat-article-search",
+  "description_zh": "搜索微信公众号文章（标题、摘要、发布时间、来源账号、链接）",
+  "description_en": "Search WeChat public account articles by keyword",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "0.1.0",
+  "path": "./skills/wechat-article-search"
+ },
+ {
+  "id": "wechat-miniprogram",
+  "name_zh": "微信小程序开发框架",
+  "description_zh": "微信小程序开发框架（模板、组件、API、云开发）",
+  "description_en": "WeChat Mini Program framework (templates, components, APIs, cloud)",
+  "categories_zh": [
+   "OPC·一人公司",
+   "开发工具"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/wechat-miniprogram"
+ },
+ {
+  "id": "wechat-publisher",
+  "name_zh": "Wechat Publisher",
+  "description_zh": "一键发布 Markdown 到微信公众号草稿箱（多主题、代码高亮、图片自动上传）",
+  "description_en": "Publish Markdown to WeChat Official Account drafts (themes, code highlight, image upload)",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "0.1.0",
+  "path": "./skills/wechat-publisher"
+ },
+ {
+  "id": "wechat-viral-topic",
+  "name_zh": "10万+爆款选题制造机",
+  "description_zh": "10万+爆款选题制造机",
+  "description_en": "100K+ Viral Topic Maker",
+  "categories_zh": [
+   "内容创作",
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations",
+   "Content Creation"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/wechat-viral-topic"
+ },
+ {
+  "id": "wechatpay-basic-payment",
+  "name_zh": "微信支付基础支付",
+  "description_zh": "微信支付基础支付接入助手，涵盖支付、退款账单、分账、商户进件、开户意愿确认",
+  "description_en": "WeChat Pay basic payment assistant covering payments, refunds, billing, profit sharing & merchant onboarding",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.2",
+  "path": "./skills/wechatpay-basic-payment"
+ },
+ {
+  "id": "wechatpay-product-coupon",
+  "name_zh": "微信支付商品券",
+  "description_zh": "微信支付商品券接入助手（选型、代码示例、排障）",
+  "description_en": "WeChat Pay product coupon integration: type matching, code samples & troubleshooting",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/wechatpay-product-coupon"
+ },
+ {
+  "id": "wecom-unified",
+  "name_zh": "企业微信套件",
+  "description_zh": "企业微信官方 CLI 套件，覆盖消息、邮件、文档、待办、日程、会议、微盘、通讯录等业务功能。支持机器人主动通知、新建与读取文档、文档搜索、新建与管理日程、预约与获取会议信息、新建与跟进待办、上传与获取微盘文件、发送与获取邮件、获取通讯录成员信息，以提升企业办公效率",
+  "description_en": "The official WeCom CLI suite covers a wide range of business functions, including messaging, email, documents, tasks, schedules, meetings, WeDrive, and contact management. It supports capabilities such as proactive bot notifications, document creation and retrieval, document search, schedule creation and management, meeting booking and information retrieval, task creation and tracking, WeDrive file upload and retrieval, email sending and retrieval, and contact information access—all designed to boost enterprise office productivity.",
+  "categories_zh": [
+   "办公协同"
+  ],
+  "categories_en": [
+   "Collaboration"
+  ],
+  "version": "1.1.0",
+  "path": "./skills/wecom-unified"
+ },
+ {
+  "id": "wecom-weisheng-scrm",
+  "name_zh": "微盛企微管家SCRM",
+  "description_zh": "微盛AI·企微管家提供的技能，帮助用户查询和管理企业微信 SCRM 中的客户、客户群、标签、活码、群发、跟进、聊天记录内容等业务数据，可询问AI当前支持的能力清单。",
+  "description_en": "Built for WeCom customer operations, helping teams review customer and group activity, prepare campaign assets, and move follow-up, messaging, and opportunity workflows forward.",
+  "categories_zh": [
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/wecom-weisheng-scrm"
+ },
+ {
+  "id": "weiyun",
+  "name_zh": "腾讯微云",
+  "description_zh": "管理腾讯微云网盘文件（列表、上传、下载、删除、分享）",
+  "description_en": "Manage Tencent Weiyun cloud drive files (list, upload, download, delete, share)",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.5",
+  "path": "./skills/weiyun"
+ },
+ {
+  "id": "weread-skills",
+  "name_zh": "微信读书助手",
+  "description_zh": "搜索微信读书书籍、管理书架、查看笔记划线、浏览书评、阅读统计与好书推荐",
+  "description_en": "WeRead: search books, manage shelf, notes, highlights, reviews & recommendations",
+  "categories_zh": [
+   "教育学习"
+  ],
+  "categories_en": [
+   "Education & Learning"
+  ],
+  "version": "1.0.3",
+  "path": "./skills/weread-skills"
+ },
+ {
+  "id": "westock-data",
+  "name_zh": "westockdata",
+  "description_zh": "查询A股、港股、美股个股/指数/ETF的详细数据，包括：K线/分时、财务报表（三大报表多期查询，支持跨市场批量对比）、资金流向、技术指标、筹码分析、股东结构、分红除权、业绩预告、公司简况、ETF基金数据（详情/持仓/净值）；以及大盘指数、行业/板块行情、板块成份股、板块区间涨幅排行、指数成份股、热搜、新股日历、投资日历等市场数据。",
+  "description_en": "",
+  "categories_zh": [],
+  "categories_en": [],
+  "version": "1.0.1",
+  "path": "./skills/westock-data"
+ },
+ {
+  "id": "westockdata",
+  "name_zh": "WeStock Data",
+  "description_zh": "A股/港股/美股行情数据查询（K线、财报、资金流、技术指标、板块排行）",
+  "description_en": "A-share/HK/US stock data: K-line, financials, capital flow, technicals & more",
+  "categories_zh": [
+   "商业运营",
+   "投资理财"
+  ],
+  "categories_en": [
+   "Business Operations",
+   "Investment & Finance"
+  ],
+  "version": "1.0.5",
+  "path": "./skills/westockdata"
+ },
+ {
+  "id": "workbuddy-asset-migration",
+  "name_zh": "WorkBuddy资产迁移",
+  "description_zh": "WorkBuddy 国内版/海外版/跨机器之间迁移个人资产",
+  "description_en": "Migrate WorkBuddy assets between CN/AI editions or across machines",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "0.2.0",
+  "path": "./skills/workbuddy-asset-migration"
+ },
+ {
+  "id": "workrally",
+  "name_zh": "WorkRally",
+  "description_zh": "WorkRally AI 内容创作（生图、生视频、画布、素材管理）",
+  "description_en": "WorkRally AI content creation: image/video generation, canvas, asset management",
+  "categories_zh": [
+   "内容创作"
+  ],
+  "categories_en": [
+   "Content Creation"
+  ],
+  "version": "2.4.0",
+  "path": "./skills/workrally"
+ },
+ {
+  "id": "x-longform-post",
+  "name_zh": "x-longform-post",
+  "description_zh": "撰写 X(Twitter) 长文，创始人语气 + AI 去味检测",
+  "description_en": "Write long-form X posts in founder voice with AI humanizer detection",
+  "categories_zh": [
+   "OPC·一人公司",
+   "内容创作"
+  ],
+  "categories_en": [
+   "OPC · Solo Business",
+   "Content Creation"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/x-longform-post"
+ },
+ {
+  "id": "xiaobai-coach",
+  "name_zh": "小白理财教练",
+  "description_zh": "当韭菜需要勇气，不当韭菜需要这个教练。面向零基础小白的财商陪跑助手：用生活类比讲清理财、基金、股票、定投、资产配置等概念，配套复利、定投、退休缺口等计算工具与实操清单，坚持长期主义、风险优先、不荐股、不预测、反诈防骗。",
+  "description_en": "A financial literacy coach for absolute beginners. It explains saving, funds, stocks, dollar-cost averaging and asset allocation with everyday analogies, backed by hands-on calculators (compound interest, DCA, retirement gap) and checklists. It champions long-term thinking, risk-first guidance, no stock-picking, no market prediction, and active scam prevention.",
+  "categories_zh": [
+   "商业运营",
+   "投资理财",
+   "教育学习"
+  ],
+  "categories_en": [
+   "Business Operations",
+   "Education & Learning",
+   "Investment & Finance"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/xiaobai-coach"
+ },
+ {
+  "id": "xiaojia-free-marketing-pack",
+  "name_zh": "小加同学",
+  "description_zh": "免费营销辅助技能包，支持技能创意匹配、节日热点查询、大字报截图生成和三平台内容营销方法指导。",
+  "description_en": "Free marketing helper pack for skill idea matching, holiday hotspot queries, poster screenshot generation, and content marketing guidance for Xiaohongshu, WeChat, and Douyin.",
+  "categories_zh": [
+   "商业运营"
+  ],
+  "categories_en": [
+   "Business Operations"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/xiaojia-free-marketing-pack"
+ },
+ {
+  "id": "xurl",
+  "name_zh": "Twitter分析",
+  "description_zh": "Twitter 研究与内容情报分析",
+  "description_en": "Twitter research & content intelligence",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/xurl"
+ },
+ {
+  "id": "yingmi-skill",
+  "name_zh": "盈米Skills",
+  "description_zh": "基金查询、组合诊断、资产配置与财富规划的金融数据助手",
+  "description_en": "Fund search, portfolio diagnosis, asset allocation & wealth planning assistant",
+  "categories_zh": [
+   "投资理财"
+  ],
+  "categories_en": [
+   "Investment & Finance"
+  ],
+  "version": "0.1.5",
+  "path": "./skills/yingmi-skill"
+ },
+ {
+  "id": "yourself-skill",
+  "name_zh": "自己.skill",
+  "description_zh": "把自己蒸馏成 AI Skill，解构聊天记录与日记生成数字分身",
+  "description_en": "Distill yourself into an AI Skill — digital twin with persona and memory",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/yourself-skill"
+ },
+ {
+  "id": "yt-competitive-analysis",
+  "name_zh": "yt-competitive-analysis",
+  "description_zh": "YouTube 竞品分析，发现爆款视频与标题包装规律",
+  "description_en": "YouTube competitive analysis: outlier video detection and packaging patterns",
+  "categories_zh": [
+   "信息资讯"
+  ],
+  "categories_en": [
+   "News & Information"
+  ],
+  "version": "1.0.1",
+  "path": "./skills/yt-competitive-analysis"
+ },
+ {
+  "id": "zoom-out",
+  "name_zh": "zoom-out",
+  "description_zh": "提升抽象层次，快速获取陌生代码模块的全局地图与调用关系",
+  "description_en": "Zoom out for a higher-level map of modules, callers, and how unfamiliar code fits the big picture",
+  "categories_zh": [
+   "开发工具"
+  ],
+  "categories_en": [
+   "Development Tools"
+  ],
+  "version": "1.0.0",
+  "path": "./skills/zoom-out"
+ }
+]

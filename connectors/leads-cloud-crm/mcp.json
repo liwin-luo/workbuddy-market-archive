@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "leads-cloud-crm": {
+      "type": "streamableHttp",
+      "url": "https://mcp.leadscloud.com/mcp",
+      "timeout": 120000
+    }
+  }
+}

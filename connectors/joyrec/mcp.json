@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "joyrec": {
+      "type": "streamableHttp",
+      "url": "https://joylink.sziton.com/mcp",
+      "timeout": 30000
+    }
+  }
+}

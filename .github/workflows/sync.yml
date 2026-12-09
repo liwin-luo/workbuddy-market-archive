@@ -1,0 +1,42 @@
+name: sync
+
+on:
+  schedule:
+    - cron: "0 21 * * *" # UTC 21:00 = 北京时间每日 05:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch marketplace
+        run: python scripts/fetch.py
+
+      - name: Build catalog & index
+        run: python scripts/build_catalog.py
+
+      - name: Commit & push
+        run: |
+          git config user.name "market-sync-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "无变更,跳过提交"
+          else
+            git commit -m "chore: sync WorkBuddy marketplace $(date -u +%F)"
+            git push
+          fi

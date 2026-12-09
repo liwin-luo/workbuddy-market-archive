@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "qveris": {
+      "type": "streamableHttp",
+      "url": "https://mcp.qveris.cn/mcp",
+      "timeout": 30000
+    }
+  }
+}

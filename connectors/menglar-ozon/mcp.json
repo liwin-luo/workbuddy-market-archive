@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "menglar-ozon": {
+      "type": "streamableHttp",
+      "url": "https://api.menglar.com/gateway/ai/mcp/ozon-mcp-service/mcp",
+      "timeout": 30000,
+      "disabled": false
+    }
+  }
+}

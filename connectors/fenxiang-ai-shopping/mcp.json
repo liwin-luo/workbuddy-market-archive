@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fenxiang-saving-assistant": {
+      "type": "streamableHttp",
+      "url": "https://api.fenxianglife.com/njia/mcp",
+      "timeout": 30000
+    }
+  }
+}
