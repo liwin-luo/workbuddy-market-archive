@@ -53,6 +53,23 @@ EXPERT_KEEP_PREFIXES = ("README",)
 MIN_SKILL_MD = 150  # 校验阈值,防坏包清空归档
 MIN_CONNECTOR_JSON = 400
 
+MAX_NAME_BYTES = 120  # 单个路径分量 UTF-8 字节上限(ext4 上限 255;市场包内中文文件名被错误编码存为 mojibake,实际字节翻倍,收紧兜底)
+
+
+def name_too_long(rel: str) -> bool:
+    """路径任一分量超长则跳过,否则 GitHub Actions(Linux)写文件会 Errno 36。"""
+    return any(len(part.encode("utf-8")) > MAX_NAME_BYTES for part in rel.split("/"))
+
+
+def write_file_safe(target: Path, data: bytes) -> bool:
+    """写单个文件;文件名过长等 OSError 时跳过(Linux runner 限制),返回是否成功。"""
+    try:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+        return True
+    except OSError:
+        return False
+
 
 def log(msg: str) -> None:
     print(msg, flush=True)
@@ -93,15 +110,14 @@ def extract_zip_subtree(zf: zipfile.ZipFile, prefix: str, dest: Path) -> int:
         if not name.startswith(prefix):
             continue
         rel = name[plen:]
-        if not rel or info.is_dir():
+        if not rel or info.is_dir() or name_too_long(rel):
             continue
         target = _safe_target(dest, rel)
         if target is None:
             log(f"  跳过越界路径:{name}")
             continue
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(zf.read(info))
-        count += 1
+        if write_file_safe(target, zf.read(info)):
+            count += 1
     return count
 
 
@@ -116,16 +132,17 @@ def extract_tar_safe(tf: tarfile.TarFile, dest: Path) -> int:
         if name.startswith("/") or ".." in name.split("/"):
             continue
         rel = name[2:] if name.startswith("./") else name
+        if name_too_long(rel):
+            continue
         target = _safe_target(dest, rel)
         if target is None:
             log(f"  跳过越界路径:{name}")
             continue
-        target.parent.mkdir(parents=True, exist_ok=True)
         src = tf.extractfile(member)
         if src is None:
             continue
-        target.write_bytes(src.read())
-        count += 1
+        if write_file_safe(target, src.read()):
+            count += 1
     return count
 
 
@@ -148,7 +165,7 @@ def mirror_replace(tmp: Path, dst: Path) -> None:
 
 def expert_keep(rel: str, size: int) -> bool:
     """专家包文件的保留规则。rel 为去掉顶层 ./ 的相对路径。"""
-    if size > EXPERT_KEEP_MAX_BYTES:
+    if size > EXPERT_KEEP_MAX_BYTES or name_too_long(rel):
         return False
     parts = rel.split("/")
     for dparts in EXPERT_KEEP_DIR_PARTS:
